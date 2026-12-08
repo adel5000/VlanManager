@@ -1,0 +1,79 @@
+<Page
+    x:Class="VlanManager.App.Pages.AddressesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    xmlns:local="using:VlanManager.App.Pages">
+    <ScrollViewer>
+        <StackPanel Padding="24,20,24,32" MaxWidth="{StaticResource PageMaxWidth}" Spacing="16">
+            <TextBlock Text="{app:Str Key=NavAddresses}" Style="{StaticResource TitleTextBlockStyle}" />
+            <ComboBox x:Name="Picker" Header="{app:Str Key=Interface}" MinWidth="320" DisplayMemberPath="Name" SelectionChanged="OnPicked" />
+            <InfoBar x:Name="DisabledBar" Visibility="{x:Bind DisabledBar.IsOpen, Mode=OneWay}" IsClosable="False" Title="{app:Str Key=InterfaceDisabledTitle}" Message="{app:Str Key=EnableToEdit}" />
+            <RadioButtons x:Name="Mode" Header="{app:Str Key=Ipv4Settings}" MaxColumns="2" SelectionChanged="OnModeChanged">
+                <RadioButton Content="{app:Str Key=AutomaticDhcp}" />
+                <RadioButton Content="{app:Str Key=StaticManual}" />
+            </RadioButtons>
+            <CommandBar x:Name="Commands" DefaultLabelPosition="Right" HorizontalAlignment="Left" Background="Transparent" IsOpen="False" OverflowButtonVisibility="Collapsed">
+                <AppBarButton Label="{app:Str Key=AddAddress}" Icon="Add" Click="OnAdd" />
+                <AppBarButton Label="{app:Str Key=ImportList}" Icon="Import" Click="OnImport" />
+                <AppBarButton Label="{app:Str Key=EditInterface}" Icon="Edit" Click="OnEditInterface" />
+            </CommandBar>
+            <TextBlock x:Name="Summary" Style="{StaticResource BodyTextBlockStyle}" IsTextSelectionEnabled="True" />
+            <Border x:Name="Table" Style="{StaticResource CardStyle}" Padding="4,12,4,4">
+                <!-- Scrolls sideways in a narrow window, so addresses are never cut off. -->
+                <ScrollViewer HorizontalScrollMode="Auto" HorizontalScrollBarVisibility="Auto" VerticalScrollMode="Disabled" VerticalScrollBarVisibility="Disabled">
+                    <StackPanel MinWidth="640">
+                        <Grid Padding="16,0,12,8" ColumnSpacing="12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="3*" />
+                                <ColumnDefinition Width="3*" />
+                                <ColumnDefinition Width="3*" />
+                                <ColumnDefinition Width="2*" />
+                                <ColumnDefinition Width="3*" />
+                                <ColumnDefinition Width="112" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Text="{app:Str Key=Address}" Style="{StaticResource ColumnHeaderStyle}" />
+                            <TextBlock Grid.Column="1" Text="{app:Str Key=SubnetMask}" Style="{StaticResource ColumnHeaderStyle}" />
+                            <TextBlock Grid.Column="2" Text="{app:Str Key=DefaultGateway}" Style="{StaticResource ColumnHeaderStyle}" />
+                            <TextBlock Grid.Column="3" Text="{app:Str Key=Source}" Style="{StaticResource ColumnHeaderStyle}" />
+                            <TextBlock Grid.Column="4" Text="{app:Str Key=Status}" Style="{StaticResource ColumnHeaderStyle}" />
+                        </Grid>
+                        <ListView x:Name="Rows" Style="{StaticResource RowListStyle}">
+                            <ListView.ItemTemplate>
+                                <DataTemplate x:DataType="local:AddressRow">
+                                    <Grid Padding="16,0,12,0" ColumnSpacing="12">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="3*" />
+                                            <ColumnDefinition Width="3*" />
+                                            <ColumnDefinition Width="3*" />
+                                            <ColumnDefinition Width="2*" />
+                                            <ColumnDefinition Width="3*" />
+                                            <ColumnDefinition Width="112" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="{x:Bind Address}" Style="{StaticResource TechnicalTextStyle}" IsTextSelectionEnabled="True" />
+                                        <TextBlock Grid.Column="1" Text="{x:Bind Mask}" Style="{StaticResource TechnicalTextStyle}" />
+                                        <TextBlock Grid.Column="2" Text="{x:Bind Gateway}" Style="{StaticResource TechnicalTextStyle}" />
+                                        <TextBlock Grid.Column="3" Text="{x:Bind Source}" VerticalAlignment="Center" />
+                                        <TextBlock Grid.Column="4" Text="{app:Str Key=Active}" VerticalAlignment="Center" Visibility="{x:Bind IsFixed}" />
+                                        <ToggleSwitch Grid.Column="4" MinWidth="0" VerticalAlignment="Center" OnContent="{app:Str Key=Active}" OffContent="{app:Str Key=Paused}" IsOn="{x:Bind IsActive}" IsEnabled="{x:Bind CanToggle}" Toggled="OnToggled" Tag="{x:Bind}" AutomationProperties.Name="{x:Bind ToggleName}" Visibility="{x:Bind HasToggle}" />
+                                        <StackPanel Grid.Column="5" Orientation="Horizontal" HorizontalAlignment="Right">
+                                            <Button Style="{StaticResource SubtleButtonStyle}" Padding="8" Tag="{x:Bind}" Click="OnPing" AutomationProperties.Name="{x:Bind PingName}" IsEnabled="{x:Bind IsActive}" ToolTipService.ToolTip="{app:Str Key=Ping}" Visibility="{x:Bind HasAddress}">
+                                                <FontIcon Glyph="&#xE9D9;" FontSize="16" />
+                                            </Button>
+                                            <Button Style="{StaticResource SubtleButtonStyle}" Padding="8" Tag="{x:Bind}" Click="OnEdit" AutomationProperties.Name="{x:Bind EditName}" Visibility="{x:Bind CanEdit}" ToolTipService.ToolTip="{app:Str Key=Edit}">
+                                                <FontIcon Glyph="&#xE70F;" FontSize="16" />
+                                            </Button>
+                                            <Button Style="{StaticResource SubtleButtonStyle}" Padding="8" Tag="{x:Bind}" Click="OnRemove" AutomationProperties.Name="{x:Bind RemoveName}" Visibility="{x:Bind CanRemove}" ToolTipService.ToolTip="{app:Str Key=Remove}">
+                                                <FontIcon Glyph="&#xE74D;" FontSize="16" />
+                                            </Button>
+                                        </StackPanel>
+                                    </Grid>
+                                </DataTemplate>
+                            </ListView.ItemTemplate>
+                        </ListView>
+                        <TextBlock x:Name="Empty" Margin="16,8,16,16" Style="{StaticResource BodyTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

@@ -1,0 +1,25 @@
+<ContentDialog
+    x:Class="VlanManager.App.Dialogs.BulkImportDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    Title="{app:Str Key=ImportTitle}"
+    PrimaryButtonText="{app:Str Key=Import}"
+    CloseButtonText="{app:Str Key=Cancel}"
+    DefaultButton="Primary"
+    PrimaryButtonClick="OnPrimary">
+    <StackPanel Spacing="12" Width="440">
+        <InfoBar x:Name="DhcpNote" Severity="Warning" IsClosable="False" Message="{app:Str Key=DhcpReplaced}" />
+        <TextBox
+            x:Name="Input"
+            Style="{StaticResource NumericBoxStyle}"
+            Header="{app:Str Key=ImportHeader}"
+            PlaceholderText="192.168.10.10/24 192.168.10.1&#x0a;10.10.20.10 255.255.255.0"
+            AcceptsReturn="True"
+            Height="180"
+            FontFamily="Consolas"
+            TextChanged="OnTextChanged"
+            ScrollViewer.VerticalScrollBarVisibility="Auto" />
+        <TextBlock x:Name="Summary" Style="{StaticResource SecondaryTextStyle}" />
+        <InfoBar x:Name="Error" Severity="Error" IsClosable="False" />
+    </StackPanel>
+</ContentDialog>

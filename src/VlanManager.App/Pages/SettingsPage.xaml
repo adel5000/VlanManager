@@ -1,0 +1,22 @@
+<Page
+    x:Class="VlanManager.App.Pages.SettingsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App">
+    <ScrollViewer>
+        <StackPanel Padding="24,20,24,32" MaxWidth="{StaticResource PageMaxWidth}" Spacing="16">
+            <TextBlock Text="{app:Str Key=NavSettings}" Style="{StaticResource TitleTextBlockStyle}" />
+            <Border Style="{StaticResource CardStyle}">
+                <!-- Each language is listed under its own name, so it can be found from the other one. -->
+                <RadioButtons x:Name="LanguageChoice" Header="{app:Str Key=Language}" SelectionChanged="OnLanguage" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+            </Border>
+            <Border Style="{StaticResource CardStyle}">
+                <RadioButtons x:Name="ThemeChoice" Header="{app:Str Key=Theme}" SelectionChanged="OnTheme">
+                    <RadioButton Content="{app:Str Key=ThemeSystem}" />
+                    <RadioButton Content="{app:Str Key=ThemeLight}" />
+                    <RadioButton Content="{app:Str Key=ThemeDark}" />
+                </RadioButtons>
+            </Border>
+            <TextBlock x:Name="About" Style="{StaticResource SecondaryTextStyle}" />
+        </StackPanel>
+    </ScrollViewer>
+</Page>

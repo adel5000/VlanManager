@@ -1,0 +1,52 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+AppPackages/
+BundleArtifacts/
+Generated\ Files/
+*.binlog
+
+# Visual Studio, Rider, VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.code-workspace
+launchSettings.json
+
+# Packages
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+
+# Tests and coverage
+TestResults/
+*.trx
+*.coverage
+coverage*.xml
+
+# Signing keys
+*.pfx
+*.snk
+*.cer
+
+# Local data: logs, saved or exported network profiles, paused addresses
+*.log
+[Ll]ogs/
+/[Pp]rofiles/
+/VlanManager/
+paused.json
+/*.json
+!/global.json
+
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store

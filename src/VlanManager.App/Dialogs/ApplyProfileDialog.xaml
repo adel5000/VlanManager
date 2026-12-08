@@ -1,0 +1,24 @@
+<ContentDialog
+    x:Class="VlanManager.App.Dialogs.ApplyProfileDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    PrimaryButtonText="{app:Str Key=Apply}"
+    CloseButtonText="{app:Str Key=Cancel}"
+    DefaultButton="Primary">
+    <StackPanel Spacing="16" Width="440">
+        <ComboBox x:Name="PortBox" Header="{app:Str Key=EthernetPort}" DisplayMemberPath="Name" HorizontalAlignment="Stretch" SelectionChanged="OnPortChanged" />
+        <CheckBox x:Name="DeleteOthers" Content="{app:Str Key=DeleteOthers}" Click="OnDeleteOthersChanged" />
+        <StackPanel Spacing="8">
+            <TextBlock x:Name="Heading" Style="{StaticResource BodyStrongTextBlockStyle}" />
+            <ScrollViewer MaxHeight="240">
+                <ItemsControl x:Name="Steps" IsTabStop="False">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate x:DataType="x:String">
+                            <TextBlock Text="{x:Bind}" TextWrapping="Wrap" Margin="0,0,12,6" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </ScrollViewer>
+        </StackPanel>
+    </StackPanel>
+</ContentDialog>

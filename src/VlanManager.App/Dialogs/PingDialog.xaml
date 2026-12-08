@@ -1,0 +1,74 @@
+<ContentDialog
+    x:Class="VlanManager.App.Dialogs.PingDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    xmlns:local="using:VlanManager.App.Dialogs"
+    Title="{app:Str Key=Ping}"
+    PrimaryButtonText="{app:Str Key=PingStart}"
+    SecondaryButtonText="{app:Str Key=PingCopy}"
+    CloseButtonText="{app:Str Key=Close}"
+    DefaultButton="Primary"
+    IsSecondaryButtonEnabled="False"
+    PrimaryButtonClick="OnStartStop"
+    SecondaryButtonClick="OnCopy"
+    Closing="OnClosing">
+    <ScrollViewer>
+        <StackPanel Spacing="16" Width="440">
+            <StackPanel Spacing="4">
+                <TextBlock Text="{app:Str Key=PingSource}" />
+                <TextBlock x:Name="Source" Style="{StaticResource TechnicalTextStyle}" FontWeight="SemiBold" IsTextSelectionEnabled="True" />
+                <TextBlock x:Name="SourceInterface" Style="{StaticResource SecondaryTextStyle}" />
+            </StackPanel>
+            <StackPanel Spacing="8">
+                <TextBox x:Name="Target" Style="{StaticResource NumericBoxStyle}" Header="{app:Str Key=PingTarget}" />
+                <ItemsControl x:Name="Suggestions" IsTabStop="False">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate><app:WrapPanel /></ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Button Content="{Binding Label}" Tag="{Binding Address}" Click="OnSuggestion" Padding="10,3,10,4" FontSize="12" />
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+            <RadioButtons x:Name="Count" Header="{app:Str Key=PingCount}" MaxColumns="2" SelectedIndex="0" />
+            <InfoBar x:Name="Error" Visibility="{x:Bind Error.IsOpen, Mode=OneWay}" Severity="Error" IsClosable="False" />
+            <StackPanel x:Name="Results" Spacing="8" Visibility="Collapsed">
+                <TextBlock x:Name="Heading" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                <ListView x:Name="Replies" Style="{StaticResource RowListStyle}" ScrollViewer.VerticalScrollMode="Auto" Height="144">
+                    <ListView.ItemContainerStyle>
+                        <Style TargetType="ListViewItem" BasedOn="{StaticResource DefaultListViewItemStyle}">
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                            <Setter Property="Padding" Value="0" />
+                            <Setter Property="MinHeight" Value="36" />
+                        </Style>
+                    </ListView.ItemContainerStyle>
+                    <ListView.ItemTemplate>
+                        <DataTemplate x:DataType="local:PingRow">
+                            <Grid ColumnSpacing="12" Padding="0,0,16,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="44" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{x:Bind Number}" Style="{StaticResource SecondaryTextStyle}" TextWrapping="NoWrap" VerticalAlignment="Center" />
+                                <Border Grid.Column="1" Style="{StaticResource BadgeStyle}" HorizontalAlignment="Left" Background="{ThemeResource SystemFillColorSuccessBackgroundBrush}" Visibility="{x:Bind IsSuccess}">
+                                    <TextBlock Text="{x:Bind Text}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource SystemFillColorSuccessBrush}" />
+                                </Border>
+                                <Border Grid.Column="1" Style="{StaticResource BadgeStyle}" HorizontalAlignment="Left" Background="{ThemeResource SystemFillColorCautionBackgroundBrush}" Visibility="{x:Bind IsTimeout}">
+                                    <TextBlock Text="{x:Bind Text}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource SystemFillColorCautionBrush}" />
+                                </Border>
+                                <Border Grid.Column="1" Style="{StaticResource BadgeStyle}" HorizontalAlignment="Left" Background="{ThemeResource SystemFillColorCriticalBackgroundBrush}" Visibility="{x:Bind IsFailure}">
+                                    <TextBlock Text="{x:Bind Text}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource SystemFillColorCriticalBrush}" />
+                                </Border>
+                                <TextBlock Grid.Column="2" Text="{x:Bind Ttl}" Style="{StaticResource SecondaryTextStyle}" VerticalAlignment="Center" />
+                            </Grid>
+                        </DataTemplate>
+                    </ListView.ItemTemplate>
+                </ListView>
+                <TextBlock x:Name="Summary" Style="{StaticResource BodyTextBlockStyle}" AutomationProperties.LiveSetting="Polite" />
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</ContentDialog>

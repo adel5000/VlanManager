@@ -1,0 +1,11 @@
+<!-- logo.svg redrawn on a 16-pixel grid, for icons of 40 pixels and less -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <rect width="16" height="16" rx="3.5" fill="#181C24"/>
+  <rect x="7" y="4" width="2" height="7" fill="#1E90F0"/>
+  <path fill="none" stroke="#00B7C3" stroke-width="2" d="M3 6V7A3 3 0 0 0 6 10H7"/>
+  <path fill="none" stroke="#2FAE2F" stroke-width="2" d="M13 6V7A3 3 0 0 1 10 10H9"/>
+  <rect x="1" y="4" width="4" height="4" rx="1.5" fill="#1FD0DB"/>
+  <rect x="6" y="2" width="4" height="4" rx="1.5" fill="#3D9FFF"/>
+  <rect x="11" y="4" width="4" height="4" rx="1.5" fill="#3CC23C"/>
+  <rect x="6" y="11" width="4" height="3" fill="#E3E7ED"/>
+</svg>

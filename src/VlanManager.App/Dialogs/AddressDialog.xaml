@@ -1,0 +1,31 @@
+<ContentDialog
+    x:Class="VlanManager.App.Dialogs.AddressDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    Title="{app:Str Key=AddAddressTitle}"
+    PrimaryButtonText="{app:Str Key=Add}"
+    CloseButtonText="{app:Str Key=Cancel}"
+    DefaultButton="Primary"
+    PrimaryButtonClick="OnPrimary">
+    <Grid ColumnSpacing="12" RowSpacing="16" Width="380">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="2*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <InfoBar x:Name="DhcpNote" Grid.ColumnSpan="2" Severity="Warning" IsClosable="False" Message="{app:Str Key=DhcpReplaced}" />
+        <TextBox x:Name="AddressBox" Style="{StaticResource NumericBoxStyle}" Grid.Row="1" Header="{app:Str Key=IpAddress}" PlaceholderText="192.168.10.10" />
+        <TextBox x:Name="PrefixBox" Style="{StaticResource NumericBoxStyle}" Grid.Row="1" Grid.Column="1" Header="{app:Str Key=PrefixOrMask}" Text="24" />
+        <TextBox x:Name="GatewayBox" Style="{StaticResource NumericBoxStyle}" Grid.Row="2" Grid.ColumnSpan="2" Header="{app:Str Key=GatewayOptional}">
+                    <TextBox.Description>
+                        <TextBlock FlowDirection="{app:Flow}" Text="{app:Str Key=GatewayHint}" Style="{StaticResource SecondaryTextStyle}" />
+                    </TextBox.Description>
+                </TextBox>
+        <InfoBar x:Name="Error" Grid.Row="3" Grid.ColumnSpan="2" Severity="Error" IsClosable="False" />
+    </Grid>
+</ContentDialog>

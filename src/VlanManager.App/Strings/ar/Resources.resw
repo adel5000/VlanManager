@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AboutVersion" xml:space="preserve"><value>VLAN Manager {0}</value></data>
+  <data name="AccessDenied" xml:space="preserve"><value>رفض Windows الوصول. شغّل VLAN Manager كمسؤول.</value></data>
+  <data name="Active" xml:space="preserve"><value>نشط</value></data>
+  <data name="AdapterCode" xml:space="preserve"><value>أعاد المحوّل الرمز {0}.</value></data>
+  <data name="AdapterDisabled" xml:space="preserve"><value>«{0}» معطّل. فعّله أولًا.</value></data>
+  <data name="AdapterGone" xml:space="preserve"><value>لم يعد محوّل الشبكة هذا موجودًا. حدّث القائمة وحاول مرة أخرى.</value></data>
+  <data name="AdapterNotShown" xml:space="preserve"><value>لا يعرض Windows المحوّل الجديد.</value></data>
+  <data name="AdapterSlow" xml:space="preserve"><value>لم يُكمل Windows تشغيل المحوّل خلال {0} ثانية.</value></data>
+  <data name="Add" xml:space="preserve"><value>إضافة</value></data>
+  <data name="AddAddress" xml:space="preserve"><value>إضافة عنوان</value></data>
+  <data name="AddAddressTitle" xml:space="preserve"><value>إضافة عنوان IPv4</value></data>
+  <data name="AddInterface" xml:space="preserve"><value>إضافة واجهة</value></data>
+  <data name="AddedInterfaces" xml:space="preserve"><value>الواجهات المضافة: {0}</value></data>
+  <data name="Address" xml:space="preserve"><value>العنوان</value></data>
+  <data name="AddressAdded" xml:space="preserve"><value>تمت إضافة العنوان</value></data>
+  <data name="AddressGone" xml:space="preserve"><value>لم يعد هذا العنوان موجودًا. حدّث القائمة وحاول مرة أخرى.</value></data>
+  <data name="AddressInvalid" xml:space="preserve"><value>«{0}» ليس عنوان IPv4 صالحًا.</value></data>
+  <data name="AddressIsBroadcast" xml:space="preserve"><value>{0} هو عنوان البث لشبكته الفرعية {1}.</value></data>
+  <data name="AddressIsNetwork" xml:space="preserve"><value>{0} هو عنوان الشبكة لشبكته الفرعية {1}.</value></data>
+  <data name="AddressReserved" xml:space="preserve"><value>لا يمكن تعيين {0} لمحوّل.</value></data>
+  <data name="AddressSaved" xml:space="preserve"><value>تم حفظ العنوان</value></data>
+  <data name="AddressTwice" xml:space="preserve"><value>{0} مكرّر في القائمة.</value></data>
+  <data name="AddressesEmpty" xml:space="preserve"><value>أدخل عنوان IP واحدًا على الأقل، مثل {0}.</value></data>
+  <data name="AddressesImported" xml:space="preserve"><value>العناوين المستوردة: {0}</value></data>
+  <data name="AllInterfaces" xml:space="preserve"><value>كل الواجهات</value></data>
+  <data name="AndMore" xml:space="preserve"><value>و{0} غيرها</value></data>
+  <data name="AppliedName" xml:space="preserve"><value>تم تطبيق {0}</value></data>
+  <data name="AppliedPartly" xml:space="preserve"><value>طُبّق {0} جزئيًا فقط.</value></data>
+  <data name="Apply" xml:space="preserve"><value>تطبيق</value></data>
+  <data name="ApplyName" xml:space="preserve"><value>تطبيق {0}</value></data>
+  <data name="ApplyingName" xml:space="preserve"><value>جارٍ تطبيق {0}</value></data>
+  <data name="AutomaticDhcp" xml:space="preserve"><value>تلقائي (DHCP)</value></data>
+  <data name="AutomaticDynamic" xml:space="preserve"><value>تلقائي (ديناميكي)</value></data>
+  <data name="AutomaticFromDhcp" xml:space="preserve"><value>تلقائي (من DHCP)</value></data>
+  <data name="Block" xml:space="preserve"><value>حظر</value></data>
+  <data name="BlockPort" xml:space="preserve"><value>حظر المنفذ {0}</value></data>
+  <data name="BothDirections" xml:space="preserve"><value>الاتجاهان</value></data>
+  <data name="Cancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Clear" xml:space="preserve"><value>مسح</value></data>
+  <data name="Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="CommandLog" xml:space="preserve"><value>سجل الأوامر</value></data>
+  <data name="Connected" xml:space="preserve"><value>متصل</value></data>
+  <data name="Copied" xml:space="preserve"><value>تم النسخ</value></data>
+  <data name="CopyAll" xml:space="preserve"><value>نسخ الكل</value></data>
+  <data name="CopyMac" xml:space="preserve"><value>نسخ MAC البطاقة الفعلية</value></data>
+  <data name="Create" xml:space="preserve"><value>إنشاء</value></data>
+  <data name="CreateInterfaceTitle" xml:space="preserve"><value>إنشاء واجهة افتراضية</value></data>
+  <data name="CreatedName" xml:space="preserve"><value>تم إنشاء {0}</value></data>
+  <data name="CreatedPartly" xml:space="preserve"><value>تم إنشاء «{0}»، لكن إعداده لم يكتمل. {1}</value></data>
+  <data name="CreatingName" xml:space="preserve"><value>جارٍ إنشاء {0}</value></data>
+  <data name="Custom" xml:space="preserve"><value>مخصّص</value></data>
+  <data name="CustomMac" xml:space="preserve"><value>عنوان MAC مخصّص</value></data>
+  <data name="CustomStatic" xml:space="preserve"><value>ثابت مخصّص</value></data>
+  <data name="DefaultGateway" xml:space="preserve"><value>البوابة الافتراضية</value></data>
+  <data name="Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="DeleteHostMessage" xml:space="preserve"><value>ينقل هذا المحوّل حركة البيانات غير الموسومة على المنفذ، وهي عادةً اتصال الإنترنت. من دونه تبقى الواجهات الأخرى على هذا المنفذ فقط متصلة. يمكنك إضافة واجهة غير موسومة لاحقًا.</value></data>
+  <data name="DeleteInterfaceMessage" xml:space="preserve"><value>سيُزال المحوّل الافتراضي وإعداداته. لن تتأثر الواجهات الأخرى.</value></data>
+  <data name="DeleteName" xml:space="preserve"><value>حذف {0}</value></data>
+  <data name="DeleteOthers" xml:space="preserve"><value>حذف الواجهات المضافة غير الموجودة في ملف التعريف هذا</value></data>
+  <data name="DeletePortRule" xml:space="preserve"><value>حذف قاعدة المنفذ {0}</value></data>
+  <data name="DeleteProfileMessage" xml:space="preserve"><value>سيُحذف ملف التعريف المحفوظ. لن تتغير الشبكة نفسها.</value></data>
+  <data name="DeleteRule" xml:space="preserve"><value>حذف القاعدة</value></data>
+  <data name="DeleteTitle" xml:space="preserve"><value>هل تريد حذف {0}؟</value></data>
+  <data name="DeletedName" xml:space="preserve"><value>تم حذف {0}</value></data>
+  <data name="DeletingName" xml:space="preserve"><value>جارٍ حذف {0}</value></data>
+  <data name="Dhcp" xml:space="preserve"><value>DHCP</value></data>
+  <data name="DhcpNotRestored" xml:space="preserve"><value>تعذّرت إعادة تشغيل DHCP: {0}</value></data>
+  <data name="DhcpReplaced" xml:space="preserve"><value>يحصل هذا المحوّل على عنوانه من DHCP. ستحلّ العناوين الثابتة محلّه.</value></data>
+  <data name="Direction" xml:space="preserve"><value>الاتجاه</value></data>
+  <data name="DisableName" xml:space="preserve"><value>تعطيل {0}</value></data>
+  <data name="Disabled" xml:space="preserve"><value>معطّل</value></data>
+  <data name="DisabledAdapters" xml:space="preserve"><value>المحوّلات الافتراضية المعطّلة</value></data>
+  <data name="DisabledName" xml:space="preserve"><value>{0} معطّل</value></data>
+  <data name="DisablingName" xml:space="preserve"><value>جارٍ تعطيل {0}</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>غير متصل</value></data>
+  <data name="DnsEmpty" xml:space="preserve"><value>أدخل خادم DNS، مثل {0}.</value></data>
+  <data name="DnsInvalid" xml:space="preserve"><value>«{0}» ليس عنوان خادم DNS صالحًا.</value></data>
+  <data name="DnsServers" xml:space="preserve"><value>خوادم DNS</value></data>
+  <data name="DnsTwice" xml:space="preserve"><value>خادم DNS {0} مكرّر.</value></data>
+  <data name="DnsValue" xml:space="preserve"><value>DNS {0}</value></data>
+  <data name="DnsValueCustom" xml:space="preserve"><value>DNS {0} (مخصّص)</value></data>
+  <data name="DriverVlanClearMessage" xml:space="preserve"><value>سينقطع الاتصال بضع ثوانٍ أثناء إعادة تشغيل بطاقة الشبكة، ثم تتوقف عن استخدام VLAN {0}.</value></data>
+  <data name="DriverVlanClearTitle" xml:space="preserve"><value>هل تريد ضبط برنامج تشغيل {0} على VLAN 0؟</value></data>
+  <data name="DriverVlanMessage" xml:space="preserve"><value>تضع بطاقة الشبكة كل بياناتها على VLAN {0}، لذلك لا يعمل DHCP غير الموسوم ولا شبكات VLAN الأخرى. اضبطها على 0 لاستخدامها. إذا كان الإنترنت يصلك عبر VLAN {0}، فأضف له بعد ذلك واجهة موسومة تستخدم DHCP.</value></data>
+  <data name="DriverVlanTitle" xml:space="preserve"><value>برنامج تشغيل {0} مضبوط على VLAN {1}</value></data>
+  <data name="Edit" xml:space="preserve"><value>تعديل</value></data>
+  <data name="EditAddressTitle" xml:space="preserve"><value>تعديل عنوان IPv4</value></data>
+  <data name="EditInterface" xml:space="preserve"><value>تعديل الواجهة</value></data>
+  <data name="EditName" xml:space="preserve"><value>تعديل {0}</value></data>
+  <data name="EnableName" xml:space="preserve"><value>تفعيل {0}</value></data>
+  <data name="EnableToEdit" xml:space="preserve"><value>فعّلها لتغيير إعداداتها.</value></data>
+  <data name="EnabledName" xml:space="preserve"><value>{0} مفعّل</value></data>
+  <data name="EnablingName" xml:space="preserve"><value>جارٍ تفعيل {0}</value></data>
+  <data name="EthernetPort" xml:space="preserve"><value>منفذ Ethernet</value></data>
+  <data name="ExportFile" xml:space="preserve"><value>تصدير إلى ملف</value></data>
+  <data name="Failed" xml:space="preserve"><value>لم تنجح العملية</value></data>
+  <data name="FirewallOff" xml:space="preserve"><value>جدار حماية Windows متوقف</value></data>
+  <data name="FirewallOffMessage" xml:space="preserve"><value>لا يعمل الحظر على هذه الشبكات حتى يتم تشغيله: {0}</value></data>
+  <data name="GatewayHint" xml:space="preserve"><value>اتركها فارغة للشبكات الداخلية المعزولة مثل 192.168.10.0/24، حتى لا تتعارض مع اتصال الإنترنت.</value></data>
+  <data name="GatewayInvalid" xml:space="preserve"><value>«{0}» ليس عنوان بوابة صالحًا.</value></data>
+  <data name="GatewayIsOwn" xml:space="preserve"><value>البوابة {0} هي عنوان المحوّل نفسه.</value></data>
+  <data name="GatewayOn" xml:space="preserve"><value>{0} على {1}</value></data>
+  <data name="GatewayOptional" xml:space="preserve"><value>البوابة الافتراضية (اختياري)</value></data>
+  <data name="GatewayOutside" xml:space="preserve"><value>البوابة {0} خارج كل الشبكات الفرعية لهذا المحوّل.</value></data>
+  <data name="GatewayUnusable" xml:space="preserve"><value>لا يمكن استخدام {0} كبوابة.</value></data>
+  <data name="GatewayValue" xml:space="preserve"><value>البوابة {0}</value></data>
+  <data name="GatewaysMessage" xml:space="preserve"><value>{0}. يرسل Windows بيانات الإنترنت عبر واحدة منها فقط، وقد لا تستجيب البقية كما هو متوقع. أزل البوابة من الشبكات المعزولة.</value></data>
+  <data name="GatewaysTitle" xml:space="preserve"><value>أكثر من بوابة افتراضية نشطة</value></data>
+  <data name="GenerateMac" xml:space="preserve"><value>توليد عشوائي</value></data>
+  <data name="GenerateMacTip" xml:space="preserve"><value>عنوان مُدار محليًا لا يطابق أي جهاز حقيقي</value></data>
+  <data name="GuardIntro" xml:space="preserve"><value>شغّل المفتاح لحظر المنفذ في جدار حماية Windows.</value></data>
+  <data name="GuardNotRead" xml:space="preserve"><value>تعذّرت قراءة قواعد جدار الحماية</value></data>
+  <data name="GuardRuleLost" xml:space="preserve"><value>لم تعد القاعدة «{0}» تشمل هذه الواجهة: {1}</value></data>
+  <data name="HostIpv4" xml:space="preserve"><value>إعدادات IPv4 لشبكة المضيف</value></data>
+  <data name="HostLocked" xml:space="preserve"><value>تحتفظ شبكة المضيف باسمها وتبقى غير موسومة. أضف واجهة أخرى لشبكة VLAN مختلفة.</value></data>
+  <data name="HostNetwork" xml:space="preserve"><value>شبكة المضيف</value></data>
+  <data name="HyperVError" xml:space="preserve"><value>تعذّرت قراءة Hyper-V</value></data>
+  <data name="HyperVOff" xml:space="preserve"><value>ميزة Hyper-V متوقفة. شغّلها وأعد تشغيل الجهاز أولًا.</value></data>
+  <data name="HyperVOffMessage" xml:space="preserve"><value>ميزة Hyper-V متوقفة على هذا الجهاز. يعمل تفعيل المحوّلات وعناوين IPv4 وحماية المنافذ من دونها.</value></data>
+  <data name="HyperVOffTitle" xml:space="preserve"><value>تحتاج شبكات VLAN إلى Hyper-V</value></data>
+  <data name="HyperVRestart" xml:space="preserve"><value>تم تشغيل Hyper-V لكنه لا يعمل بعد. أعد تشغيل الجهاز أولًا.</value></data>
+  <data name="HyperVRestartMessage" xml:space="preserve"><value>ستتوفر شبكات VLAN بعد إعادة التشغيل. إذا أعدت التشغيل بالفعل، فتأكد من تفعيل المحاكاة الافتراضية في BIOS.</value></data>
+  <data name="HyperVRestartTitle" xml:space="preserve"><value>أعد التشغيل لإكمال تشغيل Hyper-V</value></data>
+  <data name="HyperVTurnOnMessage" xml:space="preserve"><value>سيثبّت Windows ميزة Hyper-V خلال بضع دقائق، وتكتمل بعد إعادة التشغيل. أنت تختار وقت إعادة التشغيل.
+
+عند تشغيل Hyper-V يعمل VMware وVirtualBox من خلاله وقد يصبحان أبطأ، وقد لا تعمل الإصدارات القديمة منهما إطلاقًا.</value></data>
+  <data name="HyperVTurnOnTitle" xml:space="preserve"><value>هل تريد تشغيل Hyper-V؟</value></data>
+  <data name="HyperVTurnedOn" xml:space="preserve"><value>تم تشغيل Hyper-V. أعد تشغيل الجهاز للإكمال.</value></data>
+  <data name="HyperVTurningOn" xml:space="preserve"><value>جارٍ تشغيل Hyper-V</value></data>
+  <data name="HyperVUnsupported" xml:space="preserve"><value>تحتاج شبكات VLAN إلى Hyper-V المتوفر في إصدارات Windows Pro وEnterprise وEducation.</value></data>
+  <data name="HyperVUnsupportedTitle" xml:space="preserve"><value>شبكات VLAN غير متوفرة في إصدار Windows هذا</value></data>
+  <data name="Import" xml:space="preserve"><value>استيراد</value></data>
+  <data name="ImportBadPrefix" xml:space="preserve"><value>«{0}» ليس بادئة أو قناع شبكة فرعية.</value></data>
+  <data name="ImportFile" xml:space="preserve"><value>استيراد ملف</value></data>
+  <data name="ImportHeader" xml:space="preserve"><value>عنوان واحد في كل سطر، مع بوابة اختيارية</value></data>
+  <data name="ImportLine" xml:space="preserve"><value>السطر {0}: {1}</value></data>
+  <data name="ImportList" xml:space="preserve"><value>استيراد قائمة</value></data>
+  <data name="ImportNoAddress" xml:space="preserve"><value>لم يُعثر على عنوان.</value></data>
+  <data name="ImportNoPrefix" xml:space="preserve"><value>أضف بادئة ({0}) أو قناع شبكة فرعية.</value></data>
+  <data name="ImportSummary" xml:space="preserve"><value>صالحة: {0}، بها مشكلات: {1}</value></data>
+  <data name="ImportTitle" xml:space="preserve"><value>استيراد عناوين IPv4</value></data>
+  <data name="ImportTooMany" xml:space="preserve"><value>عدد القيم أكثر من اللازم.</value></data>
+  <data name="Incoming" xml:space="preserve"><value>وارد إلى هذا الجهاز</value></data>
+  <data name="Initialize" xml:space="preserve"><value>تهيئة</value></data>
+  <data name="InitializeTrunk" xml:space="preserve"><value>تهيئة VLAN Trunk</value></data>
+  <data name="Interface" xml:space="preserve"><value>الواجهة</value></data>
+  <data name="InterfaceDisabledTitle" xml:space="preserve"><value>هذه الواجهة معطّلة</value></data>
+  <data name="IpAddress" xml:space="preserve"><value>عنوان IP</value></data>
+  <data name="IpAddresses" xml:space="preserve"><value>عناوين IP، عنوان في كل سطر</value></data>
+  <data name="Ipv4Inactive" xml:space="preserve"><value>بروتوكول IPv4 غير نشط على «{0}». المنفذ المستخدم كـ VLAN Trunk تكون إعدادات IP الخاصة به على محوّلاته الافتراضية.</value></data>
+  <data name="Ipv4Settings" xml:space="preserve"><value>إعدادات IPv4</value></data>
+  <data name="KeepSettings" xml:space="preserve"><value>الاحتفاظ بـ {0}</value></data>
+  <data name="LabelCharacters" xml:space="preserve"><value>لا يمكن أن يحتوي الاسم على أي من {0}</value></data>
+  <data name="LabelEmpty" xml:space="preserve"><value>أدخل اسمًا.</value></data>
+  <data name="LabelLong" xml:space="preserve"><value>الحد الأقصى لطول الاسم {0} حرفًا.</value></data>
+  <data name="LabelSpaces" xml:space="preserve"><value>لا يمكن أن يبدأ الاسم أو ينتهي بمسافة.</value></data>
+  <data name="Language" xml:space="preserve"><value>اللغة</value></data>
+  <data name="ListSeparator" xml:space="preserve"><value>، </value></data>
+  <data name="MacAddress" xml:space="preserve"><value>عنوان MAC</value></data>
+  <data name="MacAutomatic" xml:space="preserve"><value>عنوان MAC تلقائي</value></data>
+  <data name="MacChip" xml:space="preserve"><value>MAC {0}</value></data>
+  <data name="MacChipCustom" xml:space="preserve"><value>MAC {0} (مخصّص)</value></data>
+  <data name="MacFormat" xml:space="preserve"><value>أدخل عنوان MAC من 12 خانة ست عشرية، مثل {0}.</value></data>
+  <data name="MacInUse" xml:space="preserve"><value>تستخدم «{0}» العنوان {1} على الشبكة نفسها ({2}). اختر عنوان MAC آخر.</value></data>
+  <data name="MacMulticast" xml:space="preserve"><value>هذا عنوان MAC للبث المتعدد أو العام. يجب أن تكون الخانة الثانية زوجية.</value></data>
+  <data name="MacNotApplied" xml:space="preserve"><value>منحه Windows عنوان MAC {0} بدلًا من {1}.</value></data>
+  <data name="MacNote" xml:space="preserve"><value>تغيير عنوان MAC يستبدل المحوّل الافتراضي، لذلك ينقطع هذا الاتصال بضع ثوانٍ. تبقى بقية الإعدادات كما هي.</value></data>
+  <data name="MacValue" xml:space="preserve"><value>عنوان MAC {0}</value></data>
+  <data name="MacZero" xml:space="preserve"><value>لا يمكن أن يكون عنوان MAC كله أصفارًا.</value></data>
+  <data name="MoreOptions" xml:space="preserve"><value>خيارات إضافية لـ {0}</value></data>
+  <data name="Name" xml:space="preserve"><value>الاسم</value></data>
+  <data name="NameInUse" xml:space="preserve"><value>توجد واجهة باسم «{0}» بالفعل.</value></data>
+  <data name="NavAddresses" xml:space="preserve"><value>عناوين IPv4</value></data>
+  <data name="NavInterfaces" xml:space="preserve"><value>الواجهات</value></data>
+  <data name="NavPortGuard" xml:space="preserve"><value>حماية المنافذ</value></data>
+  <data name="NavProfiles" xml:space="preserve"><value>ملفات التعريف والسجلات</value></data>
+  <data name="NavSettings" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="NicNotListed" xml:space="preserve"><value>لا يعرض Hyper-V هذه الواجهة. إذا كانت معطّلة ففعّلها وحاول مرة أخرى.</value></data>
+  <data name="NoAddressReceived" xml:space="preserve"><value>لم يُستلم عنوان</value></data>
+  <data name="NoDns" xml:space="preserve"><value>بلا DNS</value></data>
+  <data name="NoGateway" xml:space="preserve"><value>بلا بوابة</value></data>
+  <data name="NoHostNetwork" xml:space="preserve"><value>لا توجد شبكة مضيف على هذا الـ Trunk.</value></data>
+  <data name="NoIpv4" xml:space="preserve"><value>لا يوجد عنوان IPv4</value></data>
+  <data name="NoPorts" xml:space="preserve"><value>لم يُعثر على محوّل Ethernet فعلي. وصّل واحدًا أو فعّله ثم حدّث القائمة.</value></data>
+  <data name="NoProfiles" xml:space="preserve"><value>لا توجد ملفات تعريف بعد. احفظ الإعداد الحالي لتعود إليه لاحقًا بخطوة واحدة.</value></data>
+  <data name="None" xml:space="preserve"><value>بدون</value></data>
+  <data name="NotManaged" xml:space="preserve"><value>أعدّ برنامج آخر «{0}»، لذلك لم يتم تغييره.</value></data>
+  <data name="NotPresent" xml:space="preserve"><value>غير موجود</value></data>
+  <data name="NowDhcp" xml:space="preserve"><value>يُستخدم DHCP الآن</value></data>
+  <data name="Other" xml:space="preserve"><value>أخرى</value></data>
+  <data name="Outgoing" xml:space="preserve"><value>صادر من هذا الجهاز</value></data>
+  <data name="Paused" xml:space="preserve"><value>متوقف مؤقتًا</value></data>
+  <data name="PausedName" xml:space="preserve"><value>تم إيقاف {0} مؤقتًا</value></data>
+  <data name="PausedNotSaved" xml:space="preserve"><value>تعذّر حفظ قائمة العناوين المتوقفة مؤقتًا. {0}</value></data>
+  <data name="Ping" xml:space="preserve"><value>فحص الاتصال (Ping)</value></data>
+  <data name="PingBlocked" xml:space="preserve"><value>محظور على هذا الجهاز، ربما بسبب VPN أو جدار حماية</value></data>
+  <data name="PingContinuous" xml:space="preserve"><value>مستمر</value></data>
+  <data name="PingCopy" xml:space="preserve"><value>نسخ النتيجة</value></data>
+  <data name="PingCount" xml:space="preserve"><value>عدد الحزم</value></data>
+  <data name="PingFailed" xml:space="preserve"><value>فشل الفحص، رمز Windows {0}</value></data>
+  <data name="PingFrom" xml:space="preserve"><value>فحص الاتصال (Ping) من {0} إلى {1}</value></data>
+  <data name="PingHostUnreachable" xml:space="preserve"><value>تعذّر الوصول إلى المضيف المستهدف</value></data>
+  <data name="PingInternet" xml:space="preserve"><value>الإنترنت {0}</value></data>
+  <data name="PingName" xml:space="preserve"><value>فحص الاتصال من {0}</value></data>
+  <data name="PingNetworkUnreachable" xml:space="preserve"><value>تعذّر الوصول إلى الشبكة المستهدفة</value></data>
+  <data name="PingNoHost" xml:space="preserve"><value>لم يُعثر على عنوان IPv4 للاسم «{0}».</value></data>
+  <data name="PingNoRoute" xml:space="preserve"><value>لا يوجد مسار من هذا العنوان، وقد تكون البوابة غير مضبوطة</value></data>
+  <data name="PingPackets" xml:space="preserve"><value>{0} حزم</value></data>
+  <data name="PingReceived" xml:space="preserve"><value>وصل الرد، زمن الاستجابة: {0}</value></data>
+  <data name="PingSource" xml:space="preserve"><value>عنوان المصدر</value></data>
+  <data name="PingSourceUnavailable" xml:space="preserve"><value>عنوان المصدر غير مستخدم، تحقّق من الكابل</value></data>
+  <data name="PingStart" xml:space="preserve"><value>بدء</value></data>
+  <data name="PingStop" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="PingSummary" xml:space="preserve"><value>المرسلة {0}، المستلمة {1}، فقدان الحزم {2}، متوسط زمن الاستجابة {3}</value></data>
+  <data name="PingSummaryLost" xml:space="preserve"><value>المرسلة {0}، المستلمة {1}، فقدان الحزم {2}</value></data>
+  <data name="PingTarget" xml:space="preserve"><value>العنوان المستهدف أو اسم المضيف</value></data>
+  <data name="PingTargetInvalid" xml:space="preserve"><value>لا يمكن فحص «{0}». أدخل عنوان IPv4 أو اسم مضيف.</value></data>
+  <data name="PingTimedOut" xml:space="preserve"><value>انتهت مهلة الطلب</value></data>
+  <data name="PingTtl" xml:space="preserve"><value>TTL {0}</value></data>
+  <data name="PingTtlExpired" xml:space="preserve"><value>انتهت صلاحية TTL في الطريق</value></data>
+  <data name="PortBlocked" xml:space="preserve"><value>تم حظر المنفذ {0}</value></data>
+  <data name="PortInvalid" xml:space="preserve"><value>«{0}» ليس منفذًا بين 1 و{1}.</value></data>
+  <data name="PortRangeInvalid" xml:space="preserve"><value>«{0}» ليس نطاق منافذ صالحًا.</value></data>
+  <data name="PortRuleDeleted" xml:space="preserve"><value>تم حذف قاعدة المنفذ {0}</value></data>
+  <data name="PortUnblocked" xml:space="preserve"><value>لم تعد حماية المنافذ تحظر المنفذ {0}</value></data>
+  <data name="Ports" xml:space="preserve"><value>المنافذ</value></data>
+  <data name="PortsEmpty" xml:space="preserve"><value>أدخل منفذًا، مثل {0}.</value></data>
+  <data name="PowerShellFailed" xml:space="preserve"><value>تعذّر تشغيل PowerShell: {0}</value></data>
+  <data name="PowerShellNoResult" xml:space="preserve"><value>انتهى PowerShell بالرمز {0} دون نتيجة.</value></data>
+  <data name="PrefixInvalid" xml:space="preserve"><value>أدخل بادئة مثل {0} أو قناع شبكة فرعية.</value></data>
+  <data name="PrefixOrMask" xml:space="preserve"><value>البادئة أو القناع</value></data>
+  <data name="PrefixRange" xml:space="preserve"><value>يجب أن يكون طول البادئة بين {0} و{1}.</value></data>
+  <data name="PrimaryDns" xml:space="preserve"><value>DNS الأساسي</value></data>
+  <data name="ProfileExample" xml:space="preserve"><value>المكتب</value></data>
+  <data name="ProfileExists" xml:space="preserve"><value>يوجد ملف تعريف بهذا الاسم بالفعل.</value></data>
+  <data name="ProfileExported" xml:space="preserve"><value>تم تصدير ملف التعريف</value></data>
+  <data name="ProfileFileType" xml:space="preserve"><value>ملف تعريف شبكة</value></data>
+  <data name="ProfileImported" xml:space="preserve"><value>تم استيراد ملف التعريف</value></data>
+  <data name="ProfileIncomplete" xml:space="preserve"><value>ملف التعريف غير مكتمل.</value></data>
+  <data name="ProfileInterfaceError" xml:space="preserve"><value>الواجهة «{0}»: {1}</value></data>
+  <data name="ProfileInvalid" xml:space="preserve"><value>الملف ليس ملف تعريف شبكة صالحًا.</value></data>
+  <data name="ProfileMacTwice" xml:space="preserve"><value>تستخدم واجهتان عنوان MAC {0} على الشبكة نفسها.</value></data>
+  <data name="ProfileMatches" xml:space="preserve"><value>هذا المنفذ مطابق لملف التعريف بالفعل</value></data>
+  <data name="ProfileNameError" xml:space="preserve"><value>اسم ملف التعريف: {0}</value></data>
+  <data name="ProfileNameTwice" xml:space="preserve"><value>الاسم «{0}» مستخدم مرتين.</value></data>
+  <data name="ProfileNeedsHyperV" xml:space="preserve"><value>يحتوي ملف التعريف هذا على واجهات افتراضية</value></data>
+  <data name="ProfileNeedsHyperVMessage" xml:space="preserve"><value>شغّل Hyper-V من صفحة الواجهات أولًا.</value></data>
+  <data name="ProfileNotDeleted" xml:space="preserve"><value>تعذّر حذف ملف التعريف. {0}</value></data>
+  <data name="ProfileNotExported" xml:space="preserve"><value>تعذّر تصدير ملف التعريف. {0}</value></data>
+  <data name="ProfileNotRead" xml:space="preserve"><value>تعذّرت قراءة ملف التعريف. {0}</value></data>
+  <data name="ProfileNotSaved" xml:space="preserve"><value>تعذّر حفظ ملف التعريف. {0}</value></data>
+  <data name="ProfilePortError" xml:space="preserve"><value>المنفذ: {0}</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>تم حفظ ملف التعريف</value></data>
+  <data name="ProfileVersion" xml:space="preserve"><value>إصدار ملف التعريف {0} غير مدعوم.</value></data>
+  <data name="Protocol" xml:space="preserve"><value>البروتوكول</value></data>
+  <data name="ReadingAdapters" xml:space="preserve"><value>جارٍ قراءة محوّلات الشبكة</value></data>
+  <data name="Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="RemoteMessage" xml:space="preserve"><value>تغيير المحوّل الذي ينقل هذه الجلسة سيقطع اتصالك.</value></data>
+  <data name="RemoteTitle" xml:space="preserve"><value>أنت متصل عن بُعد</value></data>
+  <data name="Remove" xml:space="preserve"><value>إزالة</value></data>
+  <data name="RemoveName" xml:space="preserve"><value>إزالة {0}</value></data>
+  <data name="RemoveTrunk" xml:space="preserve"><value>إزالة الـ Trunk</value></data>
+  <data name="RemovedName" xml:space="preserve"><value>تمت إزالة {0}</value></data>
+  <data name="ReplacedPartly" xml:space="preserve"><value>أصبح لـ «{0}» محوّل جديد، لكن إعداده ({1}) لم يكتمل. {2}</value></data>
+  <data name="ResumeNeedsStatic" xml:space="preserve"><value>تستخدم هذه الواجهة DHCP. حوّلها إلى الوضع الثابت قبل استئناف العنوان.</value></data>
+  <data name="ResumedName" xml:space="preserve"><value>عاد {0} نشطًا</value></data>
+  <data name="Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="SaveSetup" xml:space="preserve"><value>حفظ الإعداد الحالي</value></data>
+  <data name="SavedName" xml:space="preserve"><value>تم حفظ {0}</value></data>
+  <data name="SavedOn" xml:space="preserve"><value>حُفظ في {0}</value></data>
+  <data name="SecondaryDns" xml:space="preserve"><value>DNS الثانوي (اختياري)</value></data>
+  <data name="SelfAssigned" xml:space="preserve"><value>معيّن ذاتيًا</value></data>
+  <data name="SetToZero" xml:space="preserve"><value>ضبط على 0</value></data>
+  <data name="ShowLog" xml:space="preserve"><value>عرض السجل</value></data>
+  <data name="Source" xml:space="preserve"><value>المصدر</value></data>
+  <data name="Static" xml:space="preserve"><value>ثابت</value></data>
+  <data name="StaticManual" xml:space="preserve"><value>ثابت (يدوي)</value></data>
+  <data name="Status" xml:space="preserve"><value>الحالة</value></data>
+  <data name="StepConfigure" xml:space="preserve"><value>ضبط {0}: {1}</value></data>
+  <data name="StepCreate" xml:space="preserve"><value>إنشاء {0} ({1}): {2}، {3}</value></data>
+  <data name="StepDelete" xml:space="preserve"><value>حذف {0} ({1})</value></data>
+  <data name="StepError" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="StepMove" xml:space="preserve"><value>نقل {0} من {1} إلى {2}</value></data>
+  <data name="StepTrunk" xml:space="preserve"><value>تحويل {0} إلى VLAN Trunk</value></data>
+  <data name="StillDisabled" xml:space="preserve"><value>قبل Windows الطلب، لكن المحوّل لا يزال معطّلًا.</value></data>
+  <data name="StillEnabled" xml:space="preserve"><value>قبل Windows الطلب، لكن المحوّل لا يزال مفعّلًا.</value></data>
+  <data name="SubnetMask" xml:space="preserve"><value>قناع الشبكة الفرعية</value></data>
+  <data name="SwitchAction" xml:space="preserve"><value>تحويل</value></data>
+  <data name="SwitchToDhcpMessage" xml:space="preserve"><value>ستُزال كل العناوين الثابتة والبوابات وخوادم DNS من هذه الواجهة. تبقى العناوين المتوقفة مؤقتًا في القائمة.</value></data>
+  <data name="SwitchToDhcpTitle" xml:space="preserve"><value>هل تريد التحويل إلى DHCP؟</value></data>
+  <data name="TaggedVlan" xml:space="preserve"><value>موسوم بمعرّف VLAN</value></data>
+  <data name="TcpAndUdp" xml:space="preserve"><value>TCP وUDP</value></data>
+  <data name="Theme" xml:space="preserve"><value>المظهر</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>داكن</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>فاتح</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>استخدام إعداد النظام</value></data>
+  <data name="TimedOut" xml:space="preserve"><value>استغرق Windows وقتًا طويلًا للاستجابة، فأُوقفت العملية. حدّث القائمة لترى ما تم تطبيقه.</value></data>
+  <data name="Trunk" xml:space="preserve"><value>Trunk</value></data>
+  <data name="TrunkCreated" xml:space="preserve"><value>أصبح {0} جاهزًا لشبكات VLAN</value></data>
+  <data name="TrunkCreating" xml:space="preserve"><value>جارٍ إنشاء VLAN Trunk</value></data>
+  <data name="TrunkDriverVlan" xml:space="preserve"><value>برنامج تشغيل الشبكة مضبوط على VLAN {0}، وهذا يمنع عمل الـ Trunk، لذلك سيُضبط على 0. إذا كان الإنترنت يصلك عبر VLAN {0}، فأضف له بعد ذلك واجهة موسومة تستخدم DHCP.</value></data>
+  <data name="TrunkGone" xml:space="preserve"><value>لم يعد الـ VLAN Trunk هذا موجودًا. حدّث القائمة وحاول مرة أخرى.</value></data>
+  <data name="TrunkInUse" xml:space="preserve"><value>لا تزال هذه الأجهزة الافتراضية تستخدم الـ Trunk: {0}. افصلها أولًا.</value></data>
+  <data name="TrunkIntro" xml:space="preserve"><value>سيُنشأ مبدّل Hyper-V خارجي على المنفذ، وينقطع الاتصال بضع ثوانٍ. بعدها تستخدم البيانات غير الموسومة محوّلًا جديدًا هو شبكة المضيف.</value></data>
+  <data name="TrunkIntroDhcp" xml:space="preserve"><value>سيُنشأ مبدّل Hyper-V خارجي على المنفذ، وينقطع الاتصال بضع ثوانٍ. بعدها تستخدم البيانات غير الموسومة محوّلًا جديدًا هو شبكة المضيف، ويحصل على عنوانه من DHCP.</value></data>
+  <data name="TrunkIpFailed" xml:space="preserve"><value>تم تغيير الـ Trunk، لكن تعذّر تطبيق إعدادات IP غير الموسومة ({0}). {1}</value></data>
+  <data name="TrunkNeedsPort" xml:space="preserve"><value>يحتاج VLAN Trunk إلى محوّل Ethernet فعلي.</value></data>
+  <data name="TrunkRemoveInterfaces" xml:space="preserve"><value>ستُحذف الواجهات التي أضفتها ({0}) مع إعداداتها.</value></data>
+  <data name="TrunkRemoveMessage" xml:space="preserve"><value>سينقطع الاتصال بضع ثوانٍ، وتعود إعدادات IP الخاصة بشبكة المضيف إلى المنفذ.</value></data>
+  <data name="TrunkRemoveTitle" xml:space="preserve"><value>هل تريد إزالة الـ Trunk من {0}؟</value></data>
+  <data name="TrunkRemoved" xml:space="preserve"><value>عاد {0} منفذًا عاديًا</value></data>
+  <data name="TrunkRemoving" xml:space="preserve"><value>جارٍ إزالة VLAN Trunk</value></data>
+  <data name="TrunkSwitchNote" xml:space="preserve"><value>يجب ضبط مبدّل الشبكة في الطرف الآخر من الكابل لنقل شبكات VLAN التي تضيفها (منفذ Trunk أو موسوم).</value></data>
+  <data name="TrunkTitle" xml:space="preserve"><value>هل تريد استخدام {0} كـ VLAN Trunk؟</value></data>
+  <data name="TurnOn" xml:space="preserve"><value>تشغيل</value></data>
+  <data name="TurnOnHyperV" xml:space="preserve"><value>تشغيل Hyper-V</value></data>
+  <data name="Unexpected" xml:space="preserve"><value>حدث خطأ غير متوقع</value></data>
+  <data name="Untagged" xml:space="preserve"><value>غير موسوم</value></data>
+  <data name="UntaggedNative" xml:space="preserve"><value>غير موسوم (أصلي)</value></data>
+  <data name="UpdatingFirewall" xml:space="preserve"><value>جارٍ تحديث قواعد جدار الحماية</value></data>
+  <data name="UpdatingIpv4" xml:space="preserve"><value>جارٍ تحديث إعدادات IPv4</value></data>
+  <data name="UpdatingName" xml:space="preserve"><value>جارٍ تحديث {0}</value></data>
+  <data name="UseAddress" xml:space="preserve"><value>استخدام {0}</value></data>
+  <data name="VlanId" xml:space="preserve"><value>معرّف VLAN</value></data>
+  <data name="VlanMode" xml:space="preserve"><value>VLAN</value></data>
+  <data name="VlanRange" xml:space="preserve"><value>يجب أن يكون معرّف VLAN بين {0} و{1}.</value></data>
+  <data name="VlanTag" xml:space="preserve"><value>VLAN {0}</value></data>
+  <data name="WaitingForDhcp" xml:space="preserve"><value>بانتظار عنوان من DHCP.</value></data>
+  <data name="WhatWillChange" xml:space="preserve"><value>ما الذي سيتغير</value></data>
+  <data name="WindowsReported" xml:space="preserve"><value>أبلغ Windows بما يلي: {0}</value></data>
+</root>

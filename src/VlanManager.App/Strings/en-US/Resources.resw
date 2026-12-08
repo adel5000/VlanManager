@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AboutVersion" xml:space="preserve"><value>VLAN Manager {0}</value></data>
+  <data name="AccessDenied" xml:space="preserve"><value>Windows denied access. Run VLAN Manager as administrator.</value></data>
+  <data name="Active" xml:space="preserve"><value>Active</value></data>
+  <data name="AdapterCode" xml:space="preserve"><value>The adapter returned code {0}.</value></data>
+  <data name="AdapterDisabled" xml:space="preserve"><value>“{0}” is disabled. Enable it first.</value></data>
+  <data name="AdapterGone" xml:space="preserve"><value>That network adapter no longer exists. Refresh and try again.</value></data>
+  <data name="AdapterNotShown" xml:space="preserve"><value>Windows does not list the new adapter.</value></data>
+  <data name="AdapterSlow" xml:space="preserve"><value>Windows did not finish bringing the adapter up within {0} seconds.</value></data>
+  <data name="Add" xml:space="preserve"><value>Add</value></data>
+  <data name="AddAddress" xml:space="preserve"><value>Add address</value></data>
+  <data name="AddAddressTitle" xml:space="preserve"><value>Add IPv4 address</value></data>
+  <data name="AddInterface" xml:space="preserve"><value>Add interface</value></data>
+  <data name="AddedInterfaces" xml:space="preserve"><value>Added interfaces: {0}</value></data>
+  <data name="Address" xml:space="preserve"><value>Address</value></data>
+  <data name="AddressAdded" xml:space="preserve"><value>Address added</value></data>
+  <data name="AddressGone" xml:space="preserve"><value>That address is no longer there. Refresh and try again.</value></data>
+  <data name="AddressInvalid" xml:space="preserve"><value>“{0}” is not a valid IPv4 address.</value></data>
+  <data name="AddressIsBroadcast" xml:space="preserve"><value>{0} is the broadcast address of its {1} subnet.</value></data>
+  <data name="AddressIsNetwork" xml:space="preserve"><value>{0} is the network address of its {1} subnet.</value></data>
+  <data name="AddressReserved" xml:space="preserve"><value>{0} can't be assigned to an adapter.</value></data>
+  <data name="AddressSaved" xml:space="preserve"><value>Address saved</value></data>
+  <data name="AddressTwice" xml:space="preserve"><value>{0} is listed twice.</value></data>
+  <data name="AddressesEmpty" xml:space="preserve"><value>Enter at least one IP address, such as {0}.</value></data>
+  <data name="AddressesImported" xml:space="preserve"><value>Addresses imported: {0}</value></data>
+  <data name="AllInterfaces" xml:space="preserve"><value>All interfaces</value></data>
+  <data name="AndMore" xml:space="preserve"><value>and {0} more</value></data>
+  <data name="AppliedName" xml:space="preserve"><value>{0} is applied</value></data>
+  <data name="AppliedPartly" xml:space="preserve"><value>{0} was only partly applied.</value></data>
+  <data name="Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="ApplyName" xml:space="preserve"><value>Apply {0}</value></data>
+  <data name="ApplyingName" xml:space="preserve"><value>Applying {0}</value></data>
+  <data name="AutomaticDhcp" xml:space="preserve"><value>Automatic (DHCP)</value></data>
+  <data name="AutomaticDynamic" xml:space="preserve"><value>Automatic (dynamic)</value></data>
+  <data name="AutomaticFromDhcp" xml:space="preserve"><value>Automatic (from DHCP)</value></data>
+  <data name="Block" xml:space="preserve"><value>Block</value></data>
+  <data name="BlockPort" xml:space="preserve"><value>Block port {0}</value></data>
+  <data name="BothDirections" xml:space="preserve"><value>Both directions</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="CommandLog" xml:space="preserve"><value>Command log</value></data>
+  <data name="Connected" xml:space="preserve"><value>Connected</value></data>
+  <data name="Copied" xml:space="preserve"><value>Copied</value></data>
+  <data name="CopyAll" xml:space="preserve"><value>Copy all</value></data>
+  <data name="CopyMac" xml:space="preserve"><value>Copy physical NIC MAC</value></data>
+  <data name="Create" xml:space="preserve"><value>Create</value></data>
+  <data name="CreateInterfaceTitle" xml:space="preserve"><value>Create virtual interface</value></data>
+  <data name="CreatedName" xml:space="preserve"><value>{0} was created</value></data>
+  <data name="CreatedPartly" xml:space="preserve"><value>“{0}” was created, but its setup did not finish. {1}</value></data>
+  <data name="CreatingName" xml:space="preserve"><value>Creating {0}</value></data>
+  <data name="Custom" xml:space="preserve"><value>Custom</value></data>
+  <data name="CustomMac" xml:space="preserve"><value>Custom MAC address</value></data>
+  <data name="CustomStatic" xml:space="preserve"><value>Custom static</value></data>
+  <data name="DefaultGateway" xml:space="preserve"><value>Default gateway</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="DeleteHostMessage" xml:space="preserve"><value>This adapter carries the port's untagged traffic, usually your internet. Without it, only the other interfaces on this port stay connected. You can add an untagged interface again later.</value></data>
+  <data name="DeleteInterfaceMessage" xml:space="preserve"><value>The virtual adapter and its settings are removed. Other interfaces are not affected.</value></data>
+  <data name="DeleteName" xml:space="preserve"><value>Delete {0}</value></data>
+  <data name="DeleteOthers" xml:space="preserve"><value>Delete added interfaces that are not in this profile</value></data>
+  <data name="DeletePortRule" xml:space="preserve"><value>Delete the rule for port {0}</value></data>
+  <data name="DeleteProfileMessage" xml:space="preserve"><value>The saved profile is deleted. The network itself does not change.</value></data>
+  <data name="DeleteRule" xml:space="preserve"><value>Delete rule</value></data>
+  <data name="DeleteTitle" xml:space="preserve"><value>Delete {0}?</value></data>
+  <data name="DeletedName" xml:space="preserve"><value>{0} was deleted</value></data>
+  <data name="DeletingName" xml:space="preserve"><value>Deleting {0}</value></data>
+  <data name="Dhcp" xml:space="preserve"><value>DHCP</value></data>
+  <data name="DhcpNotRestored" xml:space="preserve"><value>DHCP could not be turned back on: {0}</value></data>
+  <data name="DhcpReplaced" xml:space="preserve"><value>This adapter gets its address from DHCP. Static addresses replace it.</value></data>
+  <data name="Direction" xml:space="preserve"><value>Direction</value></data>
+  <data name="DisableName" xml:space="preserve"><value>Disable {0}</value></data>
+  <data name="Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="DisabledAdapters" xml:space="preserve"><value>Disabled virtual adapters</value></data>
+  <data name="DisabledName" xml:space="preserve"><value>{0} is disabled</value></data>
+  <data name="DisablingName" xml:space="preserve"><value>Disabling {0}</value></data>
+  <data name="Disconnected" xml:space="preserve"><value>Disconnected</value></data>
+  <data name="DnsEmpty" xml:space="preserve"><value>Enter a DNS server, such as {0}.</value></data>
+  <data name="DnsInvalid" xml:space="preserve"><value>“{0}” is not a valid DNS server address.</value></data>
+  <data name="DnsServers" xml:space="preserve"><value>DNS servers</value></data>
+  <data name="DnsTwice" xml:space="preserve"><value>DNS server {0} is listed twice.</value></data>
+  <data name="DnsValue" xml:space="preserve"><value>DNS {0}</value></data>
+  <data name="DnsValueCustom" xml:space="preserve"><value>DNS {0} (custom)</value></data>
+  <data name="DriverVlanClearMessage" xml:space="preserve"><value>The connection drops for a few seconds while the network card restarts. It stops using VLAN {0}.</value></data>
+  <data name="DriverVlanClearTitle" xml:space="preserve"><value>Set the {0} driver to VLAN 0?</value></data>
+  <data name="DriverVlanMessage" xml:space="preserve"><value>The network card puts all its traffic on VLAN {0}, so untagged DHCP and other VLANs can't work. Set it to 0 to use them. If your internet arrives on VLAN {0}, add a tagged interface with DHCP for it afterwards.</value></data>
+  <data name="DriverVlanTitle" xml:space="preserve"><value>The {0} driver is set to VLAN {1}</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="EditAddressTitle" xml:space="preserve"><value>Edit IPv4 address</value></data>
+  <data name="EditInterface" xml:space="preserve"><value>Edit interface</value></data>
+  <data name="EditName" xml:space="preserve"><value>Edit {0}</value></data>
+  <data name="EnableName" xml:space="preserve"><value>Enable {0}</value></data>
+  <data name="EnableToEdit" xml:space="preserve"><value>Enable it to change its settings.</value></data>
+  <data name="EnabledName" xml:space="preserve"><value>{0} is enabled</value></data>
+  <data name="EnablingName" xml:space="preserve"><value>Enabling {0}</value></data>
+  <data name="EthernetPort" xml:space="preserve"><value>Ethernet port</value></data>
+  <data name="ExportFile" xml:space="preserve"><value>Export file</value></data>
+  <data name="Failed" xml:space="preserve"><value>That didn't work</value></data>
+  <data name="FirewallOff" xml:space="preserve"><value>Windows Firewall is off</value></data>
+  <data name="FirewallOffMessage" xml:space="preserve"><value>Blocks have no effect on these networks until it is turned on: {0}</value></data>
+  <data name="GatewayHint" xml:space="preserve"><value>Leave empty for isolated internal networks like 192.168.10.0/24, so they don't compete with your internet connection.</value></data>
+  <data name="GatewayInvalid" xml:space="preserve"><value>“{0}” is not a valid gateway address.</value></data>
+  <data name="GatewayIsOwn" xml:space="preserve"><value>Gateway {0} is the adapter's own address.</value></data>
+  <data name="GatewayOn" xml:space="preserve"><value>{0} on {1}</value></data>
+  <data name="GatewayOptional" xml:space="preserve"><value>Default gateway (optional)</value></data>
+  <data name="GatewayOutside" xml:space="preserve"><value>Gateway {0} is outside every subnet on this adapter.</value></data>
+  <data name="GatewayUnusable" xml:space="preserve"><value>{0} can't be used as a gateway.</value></data>
+  <data name="GatewayValue" xml:space="preserve"><value>Gateway {0}</value></data>
+  <data name="GatewaysMessage" xml:space="preserve"><value>{0}. Windows sends internet traffic through only one of them, so the others may not respond as expected. Remove the gateway from isolated networks.</value></data>
+  <data name="GatewaysTitle" xml:space="preserve"><value>More than one default gateway is active</value></data>
+  <data name="GenerateMac" xml:space="preserve"><value>Generate random</value></data>
+  <data name="GenerateMacTip" xml:space="preserve"><value>A locally-administered address that can't match real hardware</value></data>
+  <data name="GuardIntro" xml:space="preserve"><value>Turn a switch on to block that port in Windows Firewall.</value></data>
+  <data name="GuardNotRead" xml:space="preserve"><value>Firewall rules could not be read</value></data>
+  <data name="GuardRuleLost" xml:space="preserve"><value>“{0}” no longer covers this interface: {1}</value></data>
+  <data name="HostIpv4" xml:space="preserve"><value>IPv4 for the host network</value></data>
+  <data name="HostLocked" xml:space="preserve"><value>The host network keeps its name and stays untagged. Add an interface for another VLAN instead.</value></data>
+  <data name="HostNetwork" xml:space="preserve"><value>Host network</value></data>
+  <data name="HyperVError" xml:space="preserve"><value>Hyper-V could not be read</value></data>
+  <data name="HyperVOff" xml:space="preserve"><value>Hyper-V is turned off. Turn it on and restart the PC first.</value></data>
+  <data name="HyperVOffMessage" xml:space="preserve"><value>Hyper-V is turned off on this PC. Enabling adapters, IPv4 addresses and Port Guard work without it.</value></data>
+  <data name="HyperVOffTitle" xml:space="preserve"><value>VLANs need Hyper-V</value></data>
+  <data name="HyperVRestart" xml:space="preserve"><value>Hyper-V is turned on but not running yet. Restart the PC first.</value></data>
+  <data name="HyperVRestartMessage" xml:space="preserve"><value>VLANs become available after the restart. If you have already restarted, check that virtualization is enabled in the BIOS.</value></data>
+  <data name="HyperVRestartTitle" xml:space="preserve"><value>Restart to finish turning on Hyper-V</value></data>
+  <data name="HyperVTurnOnMessage" xml:space="preserve"><value>Windows will install Hyper-V, which takes a few minutes and finishes after a restart. You choose when to restart.
+
+With Hyper-V on, VMware and VirtualBox run through it and can be slower. Older versions of them may not start at all.</value></data>
+  <data name="HyperVTurnOnTitle" xml:space="preserve"><value>Turn on Hyper-V?</value></data>
+  <data name="HyperVTurnedOn" xml:space="preserve"><value>Hyper-V is on. Restart the PC to finish.</value></data>
+  <data name="HyperVTurningOn" xml:space="preserve"><value>Turning on Hyper-V</value></data>
+  <data name="HyperVUnsupported" xml:space="preserve"><value>VLANs need Hyper-V, which comes with Windows Pro, Enterprise and Education.</value></data>
+  <data name="HyperVUnsupportedTitle" xml:space="preserve"><value>VLANs are not available on this edition of Windows</value></data>
+  <data name="Import" xml:space="preserve"><value>Import</value></data>
+  <data name="ImportBadPrefix" xml:space="preserve"><value>“{0}” is not a prefix or subnet mask.</value></data>
+  <data name="ImportFile" xml:space="preserve"><value>Import file</value></data>
+  <data name="ImportHeader" xml:space="preserve"><value>One address per line, with an optional gateway</value></data>
+  <data name="ImportLine" xml:space="preserve"><value>Line {0}: {1}</value></data>
+  <data name="ImportList" xml:space="preserve"><value>Import list</value></data>
+  <data name="ImportNoAddress" xml:space="preserve"><value>No address found.</value></data>
+  <data name="ImportNoPrefix" xml:space="preserve"><value>Add a prefix ({0}) or subnet mask.</value></data>
+  <data name="ImportSummary" xml:space="preserve"><value>Valid: {0}, with problems: {1}</value></data>
+  <data name="ImportTitle" xml:space="preserve"><value>Import IPv4 addresses</value></data>
+  <data name="ImportTooMany" xml:space="preserve"><value>Too many values.</value></data>
+  <data name="Incoming" xml:space="preserve"><value>Incoming to this PC</value></data>
+  <data name="Initialize" xml:space="preserve"><value>Initialize</value></data>
+  <data name="InitializeTrunk" xml:space="preserve"><value>Initialize VLAN trunk</value></data>
+  <data name="Interface" xml:space="preserve"><value>Interface</value></data>
+  <data name="InterfaceDisabledTitle" xml:space="preserve"><value>This interface is disabled</value></data>
+  <data name="IpAddress" xml:space="preserve"><value>IP address</value></data>
+  <data name="IpAddresses" xml:space="preserve"><value>IP addresses, one per line</value></data>
+  <data name="Ipv4Inactive" xml:space="preserve"><value>IPv4 is not active on “{0}”. A port used as a VLAN trunk keeps its IP settings on its virtual adapters.</value></data>
+  <data name="Ipv4Settings" xml:space="preserve"><value>IPv4 settings</value></data>
+  <data name="KeepSettings" xml:space="preserve"><value>Keep {0}</value></data>
+  <data name="LabelCharacters" xml:space="preserve"><value>The name can't contain any of {0}</value></data>
+  <data name="LabelEmpty" xml:space="preserve"><value>Enter a name.</value></data>
+  <data name="LabelLong" xml:space="preserve"><value>The name can be at most {0} characters.</value></data>
+  <data name="LabelSpaces" xml:space="preserve"><value>The name can't start or end with a space.</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="ListSeparator" xml:space="preserve"><value>, </value></data>
+  <data name="MacAddress" xml:space="preserve"><value>MAC address</value></data>
+  <data name="MacAutomatic" xml:space="preserve"><value>automatic MAC address</value></data>
+  <data name="MacChip" xml:space="preserve"><value>MAC {0}</value></data>
+  <data name="MacChipCustom" xml:space="preserve"><value>MAC {0} (custom)</value></data>
+  <data name="MacFormat" xml:space="preserve"><value>Enter a MAC address with 12 hex digits, such as {0}.</value></data>
+  <data name="MacInUse" xml:space="preserve"><value>“{0}” already uses {1} on the same network ({2}). Choose another MAC address.</value></data>
+  <data name="MacMulticast" xml:space="preserve"><value>That is a multicast or broadcast MAC address. The second digit must be even.</value></data>
+  <data name="MacNotApplied" xml:space="preserve"><value>Windows gave it the MAC address {0} instead of {1}.</value></data>
+  <data name="MacNote" xml:space="preserve"><value>A new MAC address replaces the virtual adapter, so this connection drops for a few seconds. Its other settings are kept.</value></data>
+  <data name="MacValue" xml:space="preserve"><value>MAC address {0}</value></data>
+  <data name="MacZero" xml:space="preserve"><value>The MAC address can't be all zeros.</value></data>
+  <data name="MoreOptions" xml:space="preserve"><value>More options for {0}</value></data>
+  <data name="Name" xml:space="preserve"><value>Name</value></data>
+  <data name="NameInUse" xml:space="preserve"><value>An interface named “{0}” already exists.</value></data>
+  <data name="NavAddresses" xml:space="preserve"><value>IPv4 addresses</value></data>
+  <data name="NavInterfaces" xml:space="preserve"><value>Interfaces</value></data>
+  <data name="NavPortGuard" xml:space="preserve"><value>Port Guard</value></data>
+  <data name="NavProfiles" xml:space="preserve"><value>Profiles and logs</value></data>
+  <data name="NavSettings" xml:space="preserve"><value>Settings</value></data>
+  <data name="NicNotListed" xml:space="preserve"><value>Hyper-V does not list that interface. If it is disabled, enable it and try again.</value></data>
+  <data name="NoAddressReceived" xml:space="preserve"><value>No address received</value></data>
+  <data name="NoDns" xml:space="preserve"><value>No DNS</value></data>
+  <data name="NoGateway" xml:space="preserve"><value>No gateway</value></data>
+  <data name="NoHostNetwork" xml:space="preserve"><value>The trunk has no host network.</value></data>
+  <data name="NoIpv4" xml:space="preserve"><value>No IPv4 address</value></data>
+  <data name="NoPorts" xml:space="preserve"><value>No physical Ethernet adapter was found. Plug in or enable one, then refresh.</value></data>
+  <data name="NoProfiles" xml:space="preserve"><value>No profiles yet. Save the current setup to switch back to it later in one step.</value></data>
+  <data name="None" xml:space="preserve"><value>None</value></data>
+  <data name="NotManaged" xml:space="preserve"><value>“{0}” was set up by another program, so it was not changed.</value></data>
+  <data name="NotPresent" xml:space="preserve"><value>Not present</value></data>
+  <data name="NowDhcp" xml:space="preserve"><value>Now using DHCP</value></data>
+  <data name="Other" xml:space="preserve"><value>Other</value></data>
+  <data name="Outgoing" xml:space="preserve"><value>Outgoing from this PC</value></data>
+  <data name="Paused" xml:space="preserve"><value>Paused</value></data>
+  <data name="PausedName" xml:space="preserve"><value>{0} is paused</value></data>
+  <data name="PausedNotSaved" xml:space="preserve"><value>The list of paused addresses could not be saved. {0}</value></data>
+  <data name="Ping" xml:space="preserve"><value>Ping</value></data>
+  <data name="PingBlocked" xml:space="preserve"><value>Blocked on this PC, possibly by a VPN or firewall</value></data>
+  <data name="PingContinuous" xml:space="preserve"><value>Continuous</value></data>
+  <data name="PingCopy" xml:space="preserve"><value>Copy result</value></data>
+  <data name="PingCount" xml:space="preserve"><value>Number of packets</value></data>
+  <data name="PingFailed" xml:space="preserve"><value>Failed, Windows code {0}</value></data>
+  <data name="PingFrom" xml:space="preserve"><value>Ping from {0} to {1}</value></data>
+  <data name="PingHostUnreachable" xml:space="preserve"><value>Destination host unreachable</value></data>
+  <data name="PingInternet" xml:space="preserve"><value>Internet {0}</value></data>
+  <data name="PingName" xml:space="preserve"><value>Ping from {0}</value></data>
+  <data name="PingNetworkUnreachable" xml:space="preserve"><value>Destination network unreachable</value></data>
+  <data name="PingNoHost" xml:space="preserve"><value>No IPv4 address was found for “{0}”.</value></data>
+  <data name="PingNoRoute" xml:space="preserve"><value>No route from this address, a gateway may be missing</value></data>
+  <data name="PingPackets" xml:space="preserve"><value>{0} packets</value></data>
+  <data name="PingReceived" xml:space="preserve"><value>Reply received: {0}</value></data>
+  <data name="PingSource" xml:space="preserve"><value>Source address</value></data>
+  <data name="PingSourceUnavailable" xml:space="preserve"><value>The source address is not in use, check the cable</value></data>
+  <data name="PingStart" xml:space="preserve"><value>Start</value></data>
+  <data name="PingStop" xml:space="preserve"><value>Stop</value></data>
+  <data name="PingSummary" xml:space="preserve"><value>Sent {0}, received {1}, packet loss {2}, average {3}</value></data>
+  <data name="PingSummaryLost" xml:space="preserve"><value>Sent {0}, received {1}, packet loss {2}</value></data>
+  <data name="PingTarget" xml:space="preserve"><value>Target address or host name</value></data>
+  <data name="PingTargetInvalid" xml:space="preserve"><value>“{0}” can't be pinged. Enter an IPv4 address or a host name.</value></data>
+  <data name="PingTimedOut" xml:space="preserve"><value>Request timed out</value></data>
+  <data name="PingTtl" xml:space="preserve"><value>TTL {0}</value></data>
+  <data name="PingTtlExpired" xml:space="preserve"><value>TTL expired on the way</value></data>
+  <data name="PortBlocked" xml:space="preserve"><value>Port {0} is blocked</value></data>
+  <data name="PortInvalid" xml:space="preserve"><value>“{0}” is not a port between 1 and {1}.</value></data>
+  <data name="PortRangeInvalid" xml:space="preserve"><value>“{0}” is not a valid port range.</value></data>
+  <data name="PortRuleDeleted" xml:space="preserve"><value>Rule for port {0} deleted</value></data>
+  <data name="PortUnblocked" xml:space="preserve"><value>Port {0} is no longer blocked by Port Guard</value></data>
+  <data name="Ports" xml:space="preserve"><value>Ports</value></data>
+  <data name="PortsEmpty" xml:space="preserve"><value>Enter a port, for example {0}.</value></data>
+  <data name="PowerShellFailed" xml:space="preserve"><value>PowerShell could not be run: {0}</value></data>
+  <data name="PowerShellNoResult" xml:space="preserve"><value>PowerShell exited with code {0} and no result.</value></data>
+  <data name="PrefixInvalid" xml:space="preserve"><value>Enter a prefix such as {0}, or a subnet mask.</value></data>
+  <data name="PrefixOrMask" xml:space="preserve"><value>Prefix or mask</value></data>
+  <data name="PrefixRange" xml:space="preserve"><value>The prefix length must be between {0} and {1}.</value></data>
+  <data name="PrimaryDns" xml:space="preserve"><value>Primary DNS</value></data>
+  <data name="ProfileExample" xml:space="preserve"><value>Office</value></data>
+  <data name="ProfileExists" xml:space="preserve"><value>A profile with that name already exists.</value></data>
+  <data name="ProfileExported" xml:space="preserve"><value>Profile exported</value></data>
+  <data name="ProfileFileType" xml:space="preserve"><value>Network profile</value></data>
+  <data name="ProfileImported" xml:space="preserve"><value>Profile imported</value></data>
+  <data name="ProfileIncomplete" xml:space="preserve"><value>The profile is incomplete.</value></data>
+  <data name="ProfileInterfaceError" xml:space="preserve"><value>Interface “{0}”: {1}</value></data>
+  <data name="ProfileInvalid" xml:space="preserve"><value>The file is not a valid network profile.</value></data>
+  <data name="ProfileMacTwice" xml:space="preserve"><value>Two interfaces use the MAC address {0} on the same network.</value></data>
+  <data name="ProfileMatches" xml:space="preserve"><value>This port already matches the profile</value></data>
+  <data name="ProfileNameError" xml:space="preserve"><value>Profile name: {0}</value></data>
+  <data name="ProfileNameTwice" xml:space="preserve"><value>The name “{0}” is used twice.</value></data>
+  <data name="ProfileNeedsHyperV" xml:space="preserve"><value>This profile contains virtual interfaces</value></data>
+  <data name="ProfileNeedsHyperVMessage" xml:space="preserve"><value>Turn on Hyper-V from the Interfaces page first.</value></data>
+  <data name="ProfileNotDeleted" xml:space="preserve"><value>The profile could not be deleted. {0}</value></data>
+  <data name="ProfileNotExported" xml:space="preserve"><value>The profile could not be exported. {0}</value></data>
+  <data name="ProfileNotRead" xml:space="preserve"><value>The profile could not be read. {0}</value></data>
+  <data name="ProfileNotSaved" xml:space="preserve"><value>The profile could not be saved. {0}</value></data>
+  <data name="ProfilePortError" xml:space="preserve"><value>Port: {0}</value></data>
+  <data name="ProfileSaved" xml:space="preserve"><value>Profile saved</value></data>
+  <data name="ProfileVersion" xml:space="preserve"><value>Profile version {0} is not supported.</value></data>
+  <data name="Protocol" xml:space="preserve"><value>Protocol</value></data>
+  <data name="ReadingAdapters" xml:space="preserve"><value>Reading network adapters</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="RemoteMessage" xml:space="preserve"><value>Changing the adapter that carries this session will disconnect you.</value></data>
+  <data name="RemoteTitle" xml:space="preserve"><value>You are connected remotely</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove</value></data>
+  <data name="RemoveName" xml:space="preserve"><value>Remove {0}</value></data>
+  <data name="RemoveTrunk" xml:space="preserve"><value>Remove trunk</value></data>
+  <data name="RemovedName" xml:space="preserve"><value>{0} was removed</value></data>
+  <data name="ReplacedPartly" xml:space="preserve"><value>“{0}” has a new adapter, but its setup ({1}) did not finish. {2}</value></data>
+  <data name="ResumeNeedsStatic" xml:space="preserve"><value>This interface uses DHCP. Switch it to static before resuming the address.</value></data>
+  <data name="ResumedName" xml:space="preserve"><value>{0} is active again</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="SaveSetup" xml:space="preserve"><value>Save current setup</value></data>
+  <data name="SavedName" xml:space="preserve"><value>{0} was saved</value></data>
+  <data name="SavedOn" xml:space="preserve"><value>Saved {0}</value></data>
+  <data name="SecondaryDns" xml:space="preserve"><value>Secondary DNS (optional)</value></data>
+  <data name="SelfAssigned" xml:space="preserve"><value>Self-assigned</value></data>
+  <data name="SetToZero" xml:space="preserve"><value>Set to 0</value></data>
+  <data name="ShowLog" xml:space="preserve"><value>Show log</value></data>
+  <data name="Source" xml:space="preserve"><value>Source</value></data>
+  <data name="Static" xml:space="preserve"><value>Static</value></data>
+  <data name="StaticManual" xml:space="preserve"><value>Static (manual)</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="StepConfigure" xml:space="preserve"><value>Set {0}: {1}</value></data>
+  <data name="StepCreate" xml:space="preserve"><value>Create {0} ({1}): {2}, {3}</value></data>
+  <data name="StepDelete" xml:space="preserve"><value>Delete {0} ({1})</value></data>
+  <data name="StepError" xml:space="preserve"><value>{0}: {1}</value></data>
+  <data name="StepMove" xml:space="preserve"><value>Move {0} from {1} to {2}</value></data>
+  <data name="StepTrunk" xml:space="preserve"><value>Turn {0} into a VLAN trunk</value></data>
+  <data name="StillDisabled" xml:space="preserve"><value>Windows accepted the request, but the adapter is still disabled.</value></data>
+  <data name="StillEnabled" xml:space="preserve"><value>Windows accepted the request, but the adapter is still enabled.</value></data>
+  <data name="SubnetMask" xml:space="preserve"><value>Subnet mask</value></data>
+  <data name="SwitchAction" xml:space="preserve"><value>Switch</value></data>
+  <data name="SwitchToDhcpMessage" xml:space="preserve"><value>All static addresses, gateways and DNS servers on this interface are removed. Paused addresses stay in the list.</value></data>
+  <data name="SwitchToDhcpTitle" xml:space="preserve"><value>Switch to DHCP?</value></data>
+  <data name="TaggedVlan" xml:space="preserve"><value>Tagged VLAN ID</value></data>
+  <data name="TcpAndUdp" xml:space="preserve"><value>TCP and UDP</value></data>
+  <data name="Theme" xml:space="preserve"><value>Theme</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Dark</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Light</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Use system setting</value></data>
+  <data name="TimedOut" xml:space="preserve"><value>Windows took too long to respond, so the operation was stopped. Refresh to see what was applied.</value></data>
+  <data name="Trunk" xml:space="preserve"><value>Trunk</value></data>
+  <data name="TrunkCreated" xml:space="preserve"><value>{0} is ready for VLANs</value></data>
+  <data name="TrunkCreating" xml:space="preserve"><value>Creating the VLAN trunk</value></data>
+  <data name="TrunkDriverVlan" xml:space="preserve"><value>The network driver is set to VLAN {0}, which blocks a trunk, so it is set to 0. If your internet arrives on VLAN {0}, add a tagged interface with DHCP for it afterwards.</value></data>
+  <data name="TrunkGone" xml:space="preserve"><value>That VLAN trunk no longer exists. Refresh and try again.</value></data>
+  <data name="TrunkInUse" xml:space="preserve"><value>The trunk is still used by these virtual machines: {0}. Disconnect them first.</value></data>
+  <data name="TrunkIntro" xml:space="preserve"><value>This creates a Hyper-V external switch on the port. The connection drops for a few seconds. Untagged traffic then uses a new adapter, the host network.</value></data>
+  <data name="TrunkIntroDhcp" xml:space="preserve"><value>This creates a Hyper-V external switch on the port. The connection drops for a few seconds. Untagged traffic then uses a new adapter, the host network, which gets its address from DHCP.</value></data>
+  <data name="TrunkIpFailed" xml:space="preserve"><value>The trunk was changed, but its untagged IP settings ({0}) could not be applied. {1}</value></data>
+  <data name="TrunkNeedsPort" xml:space="preserve"><value>A VLAN trunk needs a physical Ethernet adapter.</value></data>
+  <data name="TrunkRemoveInterfaces" xml:space="preserve"><value>The interfaces you added ({0}) are deleted, including their settings.</value></data>
+  <data name="TrunkRemoveMessage" xml:space="preserve"><value>The connection drops for a few seconds and the host network's IP settings move back to the port.</value></data>
+  <data name="TrunkRemoveTitle" xml:space="preserve"><value>Remove the trunk from {0}?</value></data>
+  <data name="TrunkRemoved" xml:space="preserve"><value>{0} is a normal port again</value></data>
+  <data name="TrunkRemoving" xml:space="preserve"><value>Removing the VLAN trunk</value></data>
+  <data name="TrunkSwitchNote" xml:space="preserve"><value>The network switch at the other end of the cable must be set to carry the VLANs you add (a trunk or tagged port).</value></data>
+  <data name="TrunkTitle" xml:space="preserve"><value>Use {0} as a VLAN trunk?</value></data>
+  <data name="TurnOn" xml:space="preserve"><value>Turn on</value></data>
+  <data name="TurnOnHyperV" xml:space="preserve"><value>Turn on Hyper-V</value></data>
+  <data name="Unexpected" xml:space="preserve"><value>Something unexpected went wrong</value></data>
+  <data name="Untagged" xml:space="preserve"><value>Untagged</value></data>
+  <data name="UntaggedNative" xml:space="preserve"><value>Untagged (native)</value></data>
+  <data name="UpdatingFirewall" xml:space="preserve"><value>Updating firewall rules</value></data>
+  <data name="UpdatingIpv4" xml:space="preserve"><value>Updating IPv4 settings</value></data>
+  <data name="UpdatingName" xml:space="preserve"><value>Updating {0}</value></data>
+  <data name="UseAddress" xml:space="preserve"><value>Use {0}</value></data>
+  <data name="VlanId" xml:space="preserve"><value>VLAN ID</value></data>
+  <data name="VlanMode" xml:space="preserve"><value>VLAN</value></data>
+  <data name="VlanRange" xml:space="preserve"><value>The VLAN ID must be between {0} and {1}.</value></data>
+  <data name="VlanTag" xml:space="preserve"><value>VLAN {0}</value></data>
+  <data name="WaitingForDhcp" xml:space="preserve"><value>Waiting for an address from DHCP.</value></data>
+  <data name="WhatWillChange" xml:space="preserve"><value>What will change</value></data>
+  <data name="WindowsReported" xml:space="preserve"><value>Windows reported: {0}</value></data>
+</root>

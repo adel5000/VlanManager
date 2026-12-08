@@ -1,0 +1,74 @@
+<ContentDialog
+    x:Class="VlanManager.App.Dialogs.InterfaceDialog"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    Title="{app:Str Key=CreateInterfaceTitle}"
+    PrimaryButtonText="{app:Str Key=Create}"
+    CloseButtonText="{app:Str Key=Cancel}"
+    DefaultButton="Primary"
+    PrimaryButtonClick="OnPrimary">
+    <Grid Width="440" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <ScrollViewer Margin="0,0,-16,0" Padding="0,0,16,0">
+            <StackPanel Spacing="20">
+                <StackPanel x:Name="VirtualSection" Spacing="20">
+                    <TextBox x:Name="NameBox" Header="{app:Str Key=Name}" PlaceholderText="VLAN 10 - Management" MaxLength="64" />
+                    <StackPanel x:Name="VlanSection" Spacing="8">
+                        <RadioButtons x:Name="VlanMode" Header="{app:Str Key=VlanMode}" MaxColumns="2" SelectedIndex="1" SelectionChanged="OnModeChanged">
+                            <RadioButton Content="{app:Str Key=UntaggedNative}" />
+                            <RadioButton Content="{app:Str Key=TaggedVlan}" />
+                        </RadioButtons>
+                        <!-- Not a NumberBox: it commits typed text only when it loses focus, so a quick Enter would submit the previous ID. -->
+                        <TextBox x:Name="IdBox" Style="{StaticResource NumericBoxStyle}" HeaderTemplate="{x:Null}" AutomationProperties.Name="{app:Str Key=VlanId}" PlaceholderText="1–4094" MaxLength="4" />
+                    </StackPanel>
+                    <StackPanel Spacing="8">
+                        <RadioButtons x:Name="MacMode" Header="{app:Str Key=MacAddress}" MaxColumns="2" SelectedIndex="0" SelectionChanged="OnModeChanged">
+                            <RadioButton Content="{app:Str Key=AutomaticDynamic}" />
+                            <RadioButton Content="{app:Str Key=CustomStatic}" />
+                        </RadioButtons>
+                        <StackPanel x:Name="MacFields" Spacing="8">
+                            <TextBox x:Name="MacBox" Style="{StaticResource NumericBoxStyle}" HeaderTemplate="{x:Null}" AutomationProperties.Name="{app:Str Key=CustomMac}" PlaceholderText="02:1A:2B:3C:4D:5E" MaxLength="17" />
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <Button Content="{app:Str Key=GenerateMac}" Click="OnRandomMac" ToolTipService.ToolTip="{app:Str Key=GenerateMacTip}" />
+                                <Button x:Name="CopyMac" Content="{app:Str Key=CopyMac}" Click="OnCopyMac" />
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock x:Name="MacNote" Text="{app:Str Key=MacNote}" Style="{StaticResource SecondaryTextStyle}" Visibility="Collapsed" />
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Spacing="12">
+                    <RadioButtons x:Name="IpMode" Header="IPv4" MaxColumns="2" SelectedIndex="0" SelectionChanged="OnModeChanged">
+                        <RadioButton Content="{app:Str Key=AutomaticDhcp}" />
+                        <RadioButton Content="{app:Str Key=StaticManual}" />
+                    </RadioButtons>
+                    <StackPanel x:Name="StaticFields" Spacing="12">
+                        <TextBox x:Name="AddressBox" Style="{StaticResource NumericBoxStyle}" Header="{app:Str Key=IpAddresses}" PlaceholderText="192.168.10.10/24" AcceptsReturn="True" MinHeight="76" MaxHeight="140" ScrollViewer.VerticalScrollBarVisibility="Auto" />
+                        <TextBox x:Name="GatewayBox" Style="{StaticResource NumericBoxStyle}" Header="{app:Str Key=GatewayOptional}">
+                            <TextBox.Description>
+                                <TextBlock FlowDirection="{app:Flow}" Text="{app:Str Key=GatewayHint}" Style="{StaticResource SecondaryTextStyle}" />
+                            </TextBox.Description>
+                        </TextBox>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Spacing="12">
+                    <RadioButtons x:Name="DnsMode" Header="{app:Str Key=DnsServers}" MaxColumns="2" SelectedIndex="0" SelectionChanged="OnModeChanged">
+                        <RadioButton x:Name="DnsAutomatic" Content="{app:Str Key=None}" />
+                        <RadioButton Content="{app:Str Key=Custom}" />
+                    </RadioButtons>
+                    <Grid x:Name="DnsFields" ColumnSpacing="12">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition />
+                            <ColumnDefinition />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="PrimaryDnsBox" Style="{StaticResource NumericBoxStyle}" Header="{app:Str Key=PrimaryDns}" PlaceholderText="1.1.1.1" />
+                        <TextBox x:Name="SecondaryDnsBox" Grid.Column="1" Style="{StaticResource NumericBoxStyle}" Header="{app:Str Key=SecondaryDns}" PlaceholderText="8.8.8.8" />
+                    </Grid>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+        <InfoBar x:Name="Error" Grid.Row="1" Severity="Error" IsClosable="False" />
+    </Grid>
+</ContentDialog>

@@ -1,0 +1,74 @@
+<Page
+    x:Class="VlanManager.App.Pages.ProfilesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    xmlns:local="using:VlanManager.App.Pages">
+    <ScrollViewer x:Name="Scroller">
+        <StackPanel Padding="24,20,24,32" MaxWidth="{StaticResource PageMaxWidth}" Spacing="16">
+            <TextBlock Text="{app:Str Key=NavProfiles}" Style="{StaticResource TitleTextBlockStyle}" />
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <Button Content="{app:Str Key=SaveSetup}" Style="{StaticResource AccentButtonStyle}" Click="OnSave" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+                <Button Content="{app:Str Key=ImportFile}" Click="OnImport" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+            </StackPanel>
+            <Border Style="{StaticResource CardStyle}" Padding="4">
+                <StackPanel>
+                    <ListView x:Name="List" Style="{StaticResource RowListStyle}">
+                        <ListView.ItemTemplate>
+                            <DataTemplate x:DataType="local:ProfileRow">
+                                <Grid Padding="16,8,8,8" ColumnSpacing="8" MinHeight="64">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel VerticalAlignment="Center">
+                                        <TextBlock Text="{x:Bind Name}" TextTrimming="CharacterEllipsis" />
+                                        <TextBlock Text="{x:Bind Detail}" Style="{StaticResource SecondaryTextStyle}" />
+                                    </StackPanel>
+                                    <Button Grid.Column="1" Content="{app:Str Key=Apply}" Tag="{x:Bind}" Click="OnApply" AutomationProperties.Name="{x:Bind ApplyName}" VerticalAlignment="Center" />
+                                    <Button Grid.Column="2" Style="{StaticResource SubtleButtonStyle}" Padding="8" VerticalAlignment="Center" AutomationProperties.Name="{x:Bind MenuName}">
+                                        <FontIcon Glyph="&#xE712;" FontSize="16" />
+                                        <Button.Flyout>
+                                            <MenuFlyout Placement="BottomEdgeAlignedRight">
+                                                <MenuFlyoutItem Text="{app:Str Key=ExportFile}" Tag="{x:Bind}" Click="OnExport" />
+                                                <MenuFlyoutItem Text="{app:Str Key=Delete}" Tag="{x:Bind}" Click="OnDelete" />
+                                            </MenuFlyout>
+                                        </Button.Flyout>
+                                    </Button>
+                                </Grid>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                    <TextBlock x:Name="Empty" Margin="16" Text="{app:Str Key=NoProfiles}" Style="{StaticResource BodyTextBlockStyle}" Foreground="{ThemeResource TextFillColorSecondaryBrush}" />
+                </StackPanel>
+            </Border>
+            <Expander x:Name="LogDrawer" Header="{app:Str Key=CommandLog}" HorizontalAlignment="Stretch" HorizontalContentAlignment="Stretch">
+                <StackPanel Spacing="8">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <Button Content="{app:Str Key=CopyAll}" Click="OnCopyLog" />
+                        <Button Content="{app:Str Key=Clear}" Click="OnClearLog" />
+                    </StackPanel>
+                    <ListView x:Name="LogList" ItemsSource="{x:Bind Entries}" SelectionMode="None" Height="320" FlowDirection="LeftToRight" AutomationProperties.Name="{app:Str Key=CommandLog}">
+                        <ListView.ItemsPanel>
+                            <ItemsPanelTemplate><ItemsStackPanel ItemsUpdatingScrollMode="KeepLastItemInView" /></ItemsPanelTemplate>
+                        </ListView.ItemsPanel>
+                        <ListView.ItemContainerStyle>
+                            <Style TargetType="ListViewItem" BasedOn="{StaticResource DefaultListViewItemStyle}">
+                                <Setter Property="MinHeight" Value="0" />
+                                <Setter Property="Padding" Value="4,1" />
+                            </Style>
+                        </ListView.ItemContainerStyle>
+                        <ListView.ItemTemplate>
+                            <DataTemplate x:DataType="local:LogRow">
+                                <Grid>
+                                    <TextBlock Text="{x:Bind Text}" FontFamily="Consolas" FontSize="12" TextWrapping="Wrap" IsTextSelectionEnabled="True" Visibility="{x:Bind IsNormal}" />
+                                    <TextBlock Text="{x:Bind Text}" FontFamily="Consolas" FontSize="12" TextWrapping="Wrap" IsTextSelectionEnabled="True" Visibility="{x:Bind IsError}" Foreground="{ThemeResource SystemFillColorCriticalBrush}" />
+                                </Grid>
+                            </DataTemplate>
+                        </ListView.ItemTemplate>
+                    </ListView>
+                </StackPanel>
+            </Expander>
+        </StackPanel>
+    </ScrollViewer>
+</Page>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 256 256" role="img" aria-label="VLAN Manager">
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262C38"/><stop offset=".55" stop-color="#181C24"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF" stop-opacity=".34"/><stop offset="1" stop-color="#FFF" stop-opacity=".06"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3BDDE6"/><stop offset="1" stop-color="#00B7C3"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45A6FF"/><stop offset="1" stop-color="#0078D4"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45CC45"/><stop offset="1" stop-color="#149414"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3F5F8"/><stop offset="1" stop-color="#B4BBC7"/></linearGradient>
+    <!-- An RJ45 socket -->
+    <path id="jack" fill="#FFF" fill-rule="evenodd" d="M-11 -9H11V5H6V9H-6V5H-11ZM-8 -6V-1H-6V-6ZM-3.5 -6V-1H-1.5V-6ZM1.5 -6V-1H3.5V-6ZM6 -6V-1H8V-6Z"/>
+  </defs>
+  <rect x="2" y="2" width="252" height="252" rx="58" fill="url(#plate)"/>
+  <rect x="3.5" y="3.5" width="249" height="249" rx="56.5" fill="none" stroke="url(#edge)" stroke-width="3"/>
+
+  <!-- Three isolated VLANs leaving one cable -->
+  <g fill="none" stroke-width="11">
+    <path stroke="#00B7C3" d="M62 108H74C104 108 117 132 117 178"/>
+    <path stroke="#107C10" d="M194 108H182C152 108 139 132 139 178"/>
+    <path stroke="#0078D4" d="M128 62V178"/>
+  </g>
+  <g fill="none" stroke-width="2.5">
+    <g stroke="#00B7C3"><circle cx="62" cy="108" r="33" stroke-opacity=".6"/><circle cx="62" cy="108" r="41" stroke-opacity=".28"/></g>
+    <g stroke="#2B95F0"><circle cx="128" cy="62" r="33" stroke-opacity=".6"/><circle cx="128" cy="62" r="41" stroke-opacity=".28"/></g>
+    <g stroke="#2FAE2F"><circle cx="194" cy="108" r="33" stroke-opacity=".6"/><circle cx="194" cy="108" r="41" stroke-opacity=".28"/></g>
+  </g>
+  <circle cx="62" cy="108" r="25" fill="url(#cyan)"/><circle cx="62" cy="108" r="19.5" fill="#007A84"/><use xlink:href="#jack" href="#jack" x="62" y="108"/>
+  <circle cx="128" cy="62" r="25" fill="url(#blue)"/><circle cx="128" cy="62" r="19.5" fill="#0058A3"/><use xlink:href="#jack" href="#jack" x="128" y="62"/>
+  <circle cx="194" cy="108" r="25" fill="url(#green)"/><circle cx="194" cy="108" r="19.5" fill="#0B5E0B"/><use xlink:href="#jack" href="#jack" x="194" y="108"/>
+
+  <!-- The physical trunk: an RJ45 plug -->
+  <path fill="#4A5366" d="M109 168H147L152 198H104Z"/>
+  <path stroke="#262C38" stroke-width="3" d="M112 176H144M110.5 183H145.5M109.5 190H146.5"/>
+  <path fill="url(#metal)" d="M106 198H150V232A4 4 0 0 1 146 236H110A4 4 0 0 1 106 232Z"/>
+  <path fill="#7F8898" d="M122 198H134V212H122Z"/>
+  <path stroke="#D99A1C" stroke-width="3" d="M113 221V236M119 221V236M125 221V236M131 221V236M137 221V236M143 221V236"/>
+</svg>

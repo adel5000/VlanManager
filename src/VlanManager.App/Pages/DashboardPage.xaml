@@ -1,0 +1,121 @@
+<Page
+    x:Class="VlanManager.App.Pages.DashboardPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:app="using:VlanManager.App"
+    xmlns:vm="using:VlanManager.App.ViewModels">
+    <Page.Resources>
+        <DataTemplate x:Key="ChipTemplate" x:DataType="x:String">
+            <Border Style="{StaticResource BadgeStyle}">
+                <TextBlock Text="{x:Bind}" Style="{StaticResource CaptionTextBlockStyle}" IsTextSelectionEnabled="True" />
+            </Border>
+        </DataTemplate>
+        <DataTemplate x:Key="InterfaceTemplate" x:DataType="vm:InterfaceCard">
+            <Grid ColumnSpacing="12">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Spacing="4" VerticalAlignment="Center">
+                    <app:WrapPanel Spacing="10">
+                        <TextBlock Text="{x:Bind Title, Mode=OneWay}" Style="{StaticResource BodyStrongTextBlockStyle}" TextTrimming="CharacterEllipsis" TextWrapping="NoWrap" />
+                        <Border Style="{StaticResource BadgeStyle}" Background="{ThemeResource AccentFillColorDefaultBrush}" Visibility="{x:Bind vm:Show.Text(Badge), Mode=OneWay}">
+                            <TextBlock Text="{x:Bind Badge, Mode=OneWay}" Style="{StaticResource CaptionTextBlockStyle}" Foreground="{ThemeResource TextOnAccentFillColorPrimaryBrush}" />
+                        </Border>
+                        <StackPanel Orientation="Horizontal" Spacing="6" Padding="0,2,0,0">
+                            <Grid VerticalAlignment="Center">
+                                <Ellipse Width="8" Height="8" Fill="{ThemeResource SystemFillColorSuccessBrush}" Visibility="{x:Bind IsUp, Mode=OneWay}" />
+                                <Ellipse Width="8" Height="8" Fill="{ThemeResource SystemFillColorCautionBrush}" Visibility="{x:Bind IsDisconnected, Mode=OneWay}" />
+                                <Ellipse Width="8" Height="8" Fill="{ThemeResource SystemFillColorNeutralBrush}" Visibility="{x:Bind IsOff, Mode=OneWay}" />
+                            </Grid>
+                            <TextBlock Text="{x:Bind StatusText, Mode=OneWay}" Style="{StaticResource CaptionTextBlockStyle}" />
+                        </StackPanel>
+                    </app:WrapPanel>
+                    <TextBlock Text="{x:Bind Detail, Mode=OneWay}" Style="{StaticResource SecondaryTextStyle}" />
+                    <ItemsControl ItemsSource="{x:Bind Chips, Mode=OneWay}" ItemTemplate="{StaticResource ChipTemplate}" IsTabStop="False" Margin="0,4,0,0">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate><app:WrapPanel /></ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                    </ItemsControl>
+                </StackPanel>
+                <ToggleSwitch
+                    Grid.Column="1"
+                    Style="{StaticResource CompactToggleStyle}"
+                    AutomationProperties.Name="{x:Bind ToggleName, Mode=OneWay}"
+                    AutomationProperties.HelpText="{x:Bind Summary, Mode=OneWay}"
+                    IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}"
+                    IsOn="{x:Bind IsOn, Mode=OneWay}"
+                    Toggled="{x:Bind OnToggled}"
+                    Visibility="{x:Bind HasSwitch, Mode=OneWay}" />
+                <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Style="{StaticResource SubtleButtonStyle}" Padding="8" Tag="{x:Bind}" Click="OnPing" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" AutomationProperties.Name="{x:Bind PingName, Mode=OneWay}" ToolTipService.ToolTip="{app:Str Key=Ping}" Visibility="{x:Bind CanPing, Mode=OneWay}">
+                        <FontIcon Glyph="&#xE9D9;" FontSize="16" />
+                    </Button>
+                    <Button Style="{StaticResource SubtleButtonStyle}" Padding="8" Tag="{x:Bind}" Click="OnEdit" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" AutomationProperties.Name="{x:Bind EditName, Mode=OneWay}" ToolTipService.ToolTip="{app:Str Key=Edit}" Visibility="{x:Bind CanEdit, Mode=OneWay}">
+                        <FontIcon Glyph="&#xE70F;" FontSize="16" />
+                    </Button>
+                    <Button Style="{StaticResource SubtleButtonStyle}" Padding="8" Tag="{x:Bind}" Click="OnDelete" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" AutomationProperties.Name="{x:Bind DeleteName, Mode=OneWay}" ToolTipService.ToolTip="{app:Str Key=Delete}" Visibility="{x:Bind CanDelete, Mode=OneWay}">
+                        <FontIcon Glyph="&#xE74D;" FontSize="16" />
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </DataTemplate>
+        <DataTemplate x:Key="NicTemplate" x:DataType="vm:InterfaceCard">
+            <Border Style="{StaticResource CardStyle}" Margin="0,0,0,8">
+                <ContentControl Content="{x:Bind}" ContentTemplate="{StaticResource InterfaceTemplate}" HorizontalContentAlignment="Stretch" IsTabStop="False" />
+            </Border>
+        </DataTemplate>
+    </Page.Resources>
+    <ScrollViewer>
+        <StackPanel Padding="24,20,24,32" MaxWidth="{StaticResource PageMaxWidth}" Spacing="12">
+            <Grid Margin="0,0,0,4">
+                <TextBlock Text="{app:Str Key=NavInterfaces}" Style="{StaticResource TitleTextBlockStyle}" />
+                <Button HorizontalAlignment="Right" VerticalAlignment="Center" Click="OnRefresh" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}">
+                    <StackPanel Orientation="Horizontal" Spacing="8">
+                        <FontIcon Glyph="&#xE72C;" FontSize="14" />
+                        <TextBlock Text="{app:Str Key=Refresh}" />
+                    </StackPanel>
+                </Button>
+            </Grid>
+            <InfoBar x:Name="RemoteBar" Visibility="{x:Bind RemoteBar.IsOpen, Mode=OneWay}" Severity="Warning" IsClosable="False" Title="{app:Str Key=RemoteTitle}" Message="{app:Str Key=RemoteMessage}" />
+            <InfoBar x:Name="HyperVBar" Visibility="{x:Bind HyperVBar.IsOpen, Mode=OneWay}" IsClosable="False">
+                <InfoBar.ActionButton>
+                    <Button x:Name="EnableHyperV" Content="{app:Str Key=TurnOnHyperV}" Click="OnEnableHyperV" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+            <InfoBar x:Name="DriverVlanBar" Visibility="{x:Bind DriverVlanBar.IsOpen, Mode=OneWay}" Severity="Warning" IsClosable="False">
+                <InfoBar.ActionButton>
+                    <Button Content="{app:Str Key=SetToZero}" Click="OnClearDriverVlan" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+                </InfoBar.ActionButton>
+            </InfoBar>
+            <InfoBar x:Name="GatewayBar" Visibility="{x:Bind GatewayBar.IsOpen, Mode=OneWay}" Severity="Warning" IsClosable="False" Title="{app:Str Key=GatewaysTitle}" />
+            <TextBlock x:Name="Empty" Text="{app:Str Key=NoPorts}" Style="{StaticResource BodyTextBlockStyle}" Visibility="Collapsed" />
+
+            <ItemsControl ItemsSource="{x:Bind Ports}" IsTabStop="False">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate x:DataType="vm:PortGroup">
+                        <StackPanel Margin="0,0,0,16">
+                            <Border Style="{StaticResource CardStyle}">
+                                <StackPanel Spacing="16">
+                                    <ContentControl Content="{x:Bind Port}" ContentTemplate="{StaticResource InterfaceTemplate}" HorizontalContentAlignment="Stretch" IsTabStop="False" />
+                                    <Button Content="{app:Str Key=InitializeTrunk}" Style="{StaticResource AccentButtonStyle}" Tag="{x:Bind}" Click="OnInitializeTrunk" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" Visibility="{x:Bind CanInitialize, Mode=OneWay}" />
+                                    <StackPanel Orientation="Horizontal" Spacing="8" Visibility="{x:Bind IsTrunk, Mode=OneWay}">
+                                        <Button Content="{app:Str Key=AddInterface}" Style="{StaticResource AccentButtonStyle}" Tag="{x:Bind}" Click="OnAddInterface" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+                                        <Button Content="{app:Str Key=RemoveTrunk}" Tag="{x:Bind}" Click="OnRemoveTrunk" IsEnabled="{x:Bind State.IsIdle, Mode=OneWay}" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </Border>
+                            <ItemsControl ItemsSource="{x:Bind Nics}" ItemTemplate="{StaticResource NicTemplate}" Margin="24,8,0,0" IsTabStop="False" Visibility="{x:Bind IsTrunk, Mode=OneWay}" />
+                        </StackPanel>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <StackPanel x:Name="LooseSection" Spacing="8" Visibility="Collapsed">
+                <TextBlock Text="{app:Str Key=DisabledAdapters}" Style="{StaticResource BodyStrongTextBlockStyle}" />
+                <ItemsControl ItemsSource="{x:Bind Loose}" ItemTemplate="{StaticResource NicTemplate}" IsTabStop="False" />
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
